@@ -1,0 +1,219 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/simulation/modelsim
+vanswer_rom
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1796967729
+!i10b 1
+!s100 Yb`m;]^>MnnUaG0l`P_V52
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IUFV@JRfX>>c0FQcB6[>E91
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1796967378
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/answer_rom.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/answer_rom.sv
+!i122 4
+L0 4 43
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1796967729.000000
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/answer_rom.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/answer_rom.sv|
+!i113 1
+Z8 o-sv -work work
+Z9 !s92 -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src
+Z10 tCvgOpt 0
+vcnn_core
+R1
+R2
+!i10b 1
+!s100 DJ[zm_Oo0=86Y;UR[06]^2
+R3
+IHWkWM3B=1^@NmKUDmVMFB1
+R4
+S1
+R0
+R5
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/cnn_core.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/cnn_core.sv
+!i122 2
+L0 3 107
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/cnn_core.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/cnn_core.sv|
+!i113 1
+R8
+R9
+R10
+vconv3x3_core
+R1
+R2
+!i10b 1
+!s100 :f7P^BTghR0fRNa9?K1BE0
+R3
+IBKmD]c@z6SoG;7`3=Xd__0
+R4
+S1
+R0
+R5
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/conv3x3_core.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/conv3x3_core.sv
+!i122 0
+L0 3 80
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/conv3x3_core.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/conv3x3_core.sv|
+!i113 1
+R8
+R9
+R10
+vde1soc_top
+R1
+!s110 1796967731
+!i10b 1
+!s100 oK>lCjG:<?^WCMVBcoDza0
+R3
+Io2FNWHSS4kh1N0bT]Plcl1
+R4
+S1
+R0
+w1796967377
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/de1soc_top.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/de1soc_top.sv
+!i122 7
+L0 8 74
+R6
+r1
+!s85 0
+31
+!s108 1796967730.000000
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/de1soc_top.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/de1soc_top.sv|
+!i113 1
+R8
+!s92 -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc
+R10
+vdemo_core
+R1
+R2
+!i10b 1
+!s100 J_1SgCilo>KRMGAQe_KUO0
+R3
+ITZcINSM=Q]kKFf3jNn4De0
+R4
+S1
+R0
+R5
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/demo_core.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/demo_core.sv
+!i122 5
+L0 4 89
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/demo_core.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/demo_core.sv|
+!i113 1
+R8
+R9
+R10
+vimage_rom
+R1
+R2
+!i10b 1
+!s100 [?]2lbQURRcjJOWmiIP=N0
+R3
+I0;g]OiSn3GzJ_ZENUbQ0[2
+R4
+S1
+R0
+R5
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/image_rom.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/image_rom.sv
+!i122 3
+L0 4 149
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/image_rom.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/image_rom.sv|
+!i113 1
+R8
+R9
+R10
+vkernel_rom
+R1
+R2
+!i10b 1
+!s100 XFc2Y]ZN?C3LjJ0Me9C9o3
+R3
+IeamI<@7P5LE8=V60Yig4[2
+R4
+S1
+R0
+R5
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/kernel_rom.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/kernel_rom.sv
+!i122 1
+L0 2 15
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/kernel_rom.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/kernel_rom.sv|
+!i113 1
+R8
+R9
+R10
+vseg7
+R1
+R2
+!i10b 1
+!s100 <k:X8AlOi=_U<ZZcFZIjz2
+R3
+IJL6REVWQ3J5J[Pm[kh=C32
+R4
+S1
+R0
+R5
+8C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/seg7.sv
+FC:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/seg7.sv
+!i122 6
+L0 3 27
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/seg7.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src|C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/seg7.sv|
+!i113 1
+R8
+R9
+R10

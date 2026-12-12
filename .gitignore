@@ -1,0 +1,18 @@
+# hasil simulasi dan cache Python
+*.out
+__pycache__/
+.ipynb_checkpoints/
+# sisa kompilasi Quartus (besar, bisa dibuat ulang)
+fpga/de1soc/db/
+fpga/de1soc/incremental_db/
+fpga/de1soc/*.qws
+fpga/de1soc/output_files/*
+!fpga/de1soc/output_files/*.sof
+!fpga/de1soc/output_files/*.rpt
+!fpga/de1soc/output_files/*.summary
+# sisa Vivado
+.Xil/
+vivado*.jou
+vivado*.log
+# folder run LibreLane: besar dan banyak. Run final ditambahkan manual (lihat catatan)
+librelane/runs/

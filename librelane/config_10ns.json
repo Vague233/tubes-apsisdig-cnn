@@ -1,0 +1,10 @@
+{
+  "DESIGN_NAME": "cnn_core",
+  "VERILOG_FILES": [
+    "dir::../src/conv3x3_core.sv",
+    "dir::../src/kernel_rom.sv",
+    "dir::../src/cnn_core.sv"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10
+}

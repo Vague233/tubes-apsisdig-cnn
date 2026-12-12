@@ -1,0 +1,34 @@
+Run: RUN_2026-12-12_01-05-13
+CLOCK_PERIOD: 10 ns
+
+-- Ukuran dan luas --
+Die               : 173.8 x 184.6 um  (32082 um2)
+Luas inti (core)  : 26059 um2
+Luas sel standar  : 18917 um2  (tanpa filler)
+Utilisasi         : 72.6 %
+Jumlah sel logika : 2010  (sekuensial 204, buffer perbaikan 425, di antaranya hold 37)
+Daya total (est.) : 2.863 mW
+
+-- Pemeriksaan layout (harus semua OK) --
+DRC routing  OK  0
+DRC Magic    OK  0
+DRC KLayout  OK  0
+LVS          OK  0
+Antena       OK  0
+
+-- Timing per corner (slack dalam ns; >= 0 berarti lulus) --
+max_ff_n40C_1v95     setup    4.717   hold   0.115   lulus
+max_ss_100C_1v60     setup   -3.553   hold   0.865   GAGAL
+max_tt_025C_1v80     setup    2.731   hold   0.314   lulus
+min_ff_n40C_1v95     setup    4.756   hold   0.111   lulus
+min_ss_100C_1v60     setup   -3.333   hold   0.861   GAGAL
+min_tt_025C_1v80     setup    2.862   hold    0.31   lulus
+nom_ff_n40C_1v95     setup    4.738   hold   0.113   lulus
+nom_ss_100C_1v60     setup   -3.437   hold   0.863   GAGAL
+nom_tt_025C_1v80     setup    2.798   hold   0.312   lulus
+
+Layout (DRC+LVS)      : LULUS
+Timing corner tipikal : LULUS
+Timing semua corner   : GAGAL (corner lambat ss belum memenuhi)
+Catatan: 89 pelanggaran max-slew (di corner lambat)
+Catatan: 2 net mengambang (floating), cek netlist

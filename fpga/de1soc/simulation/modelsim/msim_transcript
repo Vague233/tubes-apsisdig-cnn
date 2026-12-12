@@ -1,0 +1,93 @@
+# Reading pref.tcl
+# do de1soc_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/conv3x3_core.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/conv3x3_core.sv 
+# -- Compiling module conv3x3_core
+# 
+# Top level modules:
+# 	conv3x3_core
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/kernel_rom.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/kernel_rom.sv 
+# -- Compiling module kernel_rom
+# 
+# Top level modules:
+# 	kernel_rom
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/cnn_core.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/cnn_core.sv 
+# -- Compiling module cnn_core
+# 
+# Top level modules:
+# 	cnn_core
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/image_rom.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/image_rom.sv 
+# -- Compiling module image_rom
+# 
+# Top level modules:
+# 	image_rom
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/answer_rom.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/answer_rom.sv 
+# -- Compiling module answer_rom
+# 
+# Top level modules:
+# 	answer_rom
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/demo_core.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/demo_core.sv 
+# -- Compiling module demo_core
+# 
+# Top level modules:
+# 	demo_core
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/seg7.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:09 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/src/seg7.sv 
+# -- Compiling module seg7
+# 
+# Top level modules:
+# 	seg7
+# End time: 12:42:09 on Dec 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc {C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/de1soc_top.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:42:10 on Dec 11,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc" C:/Users/danar/Downloads/tubes_tahap4a_fpga/tubes/fpga/de1soc/de1soc_top.sv 
+# -- Compiling module de1soc_top
+# 
+# Top level modules:
+# 	de1soc_top
+# End time: 12:42:11 on Dec 11,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
