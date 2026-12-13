@@ -1,0 +1,6 @@
+kernel 0: latensi 244 clk, hasil 28 ff ff 28
+kernel 1: latensi 244 clk, hasil ff 00 ff ff
+kernel 2: latensi 244 clk, hasil ff 8d ff 49
+kernel 3: latensi 244 clk, hasil 57 98 b3 5d
+SELESAI tb_latensi
+tb/tb_latensi.sv:47: $finish called at 9864 (1s)
