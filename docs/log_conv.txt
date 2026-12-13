@@ -1,0 +1,2 @@
+PASS: 200 vektor cocok dengan golden model
+tb/tb_conv3x3_core.sv:50: $finish called at 24030000 (1ps)

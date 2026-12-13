@@ -1,0 +1,97 @@
+Kunci jawaban papan DE1-SoC (dibuat oleh tb/golden_cnn.py papan)
+Saklar ditulis SW6..SW0 (1 = naik). SW6..SW5 = 00 menampilkan hasil ke-0;
+ganti dua digit pertama jadi 01, 10, 11 untuk hasil ke-1, ke-2, ke-3.
+Hasil ke-0 kiri atas, ke-1 kanan atas, ke-2 kiri bawah, ke-3 kanan bawah.
+
+No  Citra             Kernel   SW6..SW0  HEX5,HEX4  Hasil 0, 1, 2, 3 (hex)
+----------------------------------------------------------------------------
+ 1  0 nol             sobel_x  0000000   0, 0       00, 00, 00, 00
+ 2  0 nol             sobel_y  0000001   0, 1       00, 00, 00, 00
+ 3  0 nol             sharpen  0000010   0, 2       00, 00, 00, 00
+ 4  0 nol             blur     0000011   0, 3       00, 00, 00, 00
+ 5  1 putih           sobel_x  0000100   1, 0       00, 00, 00, 00
+ 6  1 putih           sobel_y  0000101   1, 1       00, 00, 00, 00
+ 7  1 putih           sharpen  0000110   1, 2       FF, FF, FF, FF
+ 8  1 putih           blur     0000111   1, 3       FF, FF, FF, FF
+ 9  2 tepi_vertikal   sobel_x  0001000   2, 0       FF, FF, FF, FF
+10  2 tepi_vertikal   sobel_y  0001001   2, 1       00, 00, 00, 00
+11  2 tepi_vertikal   sharpen  0001010   2, 2       00, FF, 00, FF
+12  2 tepi_vertikal   blur     0001011   2, 3       3F, FF, 3F, FF
+13  3 tepi_horizontal sobel_x  0001100   3, 0       00, 00, 00, 00
+14  3 tepi_horizontal sobel_y  0001101   3, 1       FF, FF, FF, FF
+15  3 tepi_horizontal sharpen  0001110   3, 2       00, 00, FF, FF
+16  3 tepi_horizontal blur     0001111   3, 3       3F, 3F, FF, FF
+17  4 kotak           sobel_x  0010000   4, 0       FF, 00, FF, 00
+18  4 kotak           sobel_y  0010001   4, 1       FF, FF, 00, 00
+19  4 kotak           sharpen  0010010   4, 2       FF, FF, FF, FF
+20  4 kotak           blur     0010011   4, 3       FF, FF, FF, FF
+21  5 titik           sobel_x  0010100   5, 0       FF, 00, FF, 00
+22  5 titik           sobel_y  0010101   5, 1       FF, FF, 00, 00
+23  5 titik           sharpen  0010110   5, 2       FF, 00, 00, 00
+24  5 titik           blur     0010111   5, 3       3F, 1F, 1F, 0F
+25  6 gradasi         sobel_x  0011000   6, 0       38, 38, 38, 38
+26  6 gradasi         sobel_y  0011001   6, 1       FF, FF, FF, FF
+27  6 gradasi         sharpen  0011010   6, 2       56, 64, 9E, AC
+28  6 gradasi         blur     0011011   6, 3       56, 64, 9E, AC
+29  7 diagonal        sobel_x  0011100   7, 0       FF, 00, FF, FF
+30  7 diagonal        sobel_y  0011101   7, 1       FF, FF, 00, FF
+31  7 diagonal        sharpen  0011110   7, 2       FF, 00, 00, FF
+32  7 diagonal        blur     0011111   7, 3       5F, 3F, 3F, 5F
+
+Citra (piksel desimal, 6x6):
+  0 nol:
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+  1 putih:
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+  2 tepi_vertikal:
+      0   0   0 255 255 255
+      0   0   0 255 255 255
+      0   0   0 255 255 255
+      0   0   0 255 255 255
+      0   0   0 255 255 255
+      0   0   0 255 255 255
+  3 tepi_horizontal:
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+    255 255 255 255 255 255
+  4 kotak:
+      0   0   0   0   0   0
+      0 255 255 255 255   0
+      0 255 255 255 255   0
+      0 255 255 255 255   0
+      0 255 255 255 255   0
+      0   0   0   0   0   0
+  5 titik:
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0 255   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+      0   0   0   0   0   0
+  6 gradasi:
+      0   7  14  21  28  35
+     36  43  50  57  64  71
+     72  79  86  93 100 107
+    108 115 122 129 136 143
+    144 151 158 165 172 179
+    180 187 194 201 208 215
+  7 diagonal:
+    255   0   0   0   0   0
+      0 255   0   0   0   0
+      0   0 255   0   0   0
+      0   0   0 255   0   0
+      0   0   0   0 255   0
+      0   0   0   0   0 255

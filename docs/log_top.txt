@@ -1,0 +1,8 @@
+32 kombinasi diperiksa, kesalahan sejauh ini: 0
+PASS start saat sibuk diabaikan
+PASS reset di tengah proses
+PASS penguji rusak ditolak (LEDR8 menyala, HEX1:HEX0=FE, HEX3:HEX2=FF)
+PASS seg7: 16 digit benar, aktif rendah
+coverage FSM demo_core: 11111 (5 state)
+HASIL AKHIR: PASS (35 proses, penguji rusak ditolak, start-sibuk, reset, seg7, coverage FSM)
+tb/tb_de1soc_top.sv:192: $finish called at 199591000 (1ps)

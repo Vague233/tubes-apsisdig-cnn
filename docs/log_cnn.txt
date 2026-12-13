@@ -1,0 +1,5 @@
+frame cocok    : 100 dari 100
+uji reset lulus: 5 dari 5
+coverage FSM   : cnn_core 11111 (5 state), conv3x3_core 1111 (4 state)
+HASIL AKHIR: PASS (100 frame, 5 uji reset, coverage FSM lengkap)
+tb/tb_cnn_core.sv:145: $finish called at 262116000 (1ps)
