@@ -16,3 +16,4 @@ vivado*.jou
 vivado*.log
 # folder run LibreLane: besar dan banyak. Run final ditambahkan manual (lihat catatan)
 librelane/runs/
+*.zip
