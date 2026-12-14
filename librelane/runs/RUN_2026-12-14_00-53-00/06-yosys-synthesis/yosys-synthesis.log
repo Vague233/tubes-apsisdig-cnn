@@ -1,0 +1,1930 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Liberty frontend: /home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: /home/danar/tubes/src/conv3x3_core.sv
+Parsing SystemVerilog input from `/home/danar/tubes/src/conv3x3_core.sv' to AST representation.
+Storing AST representation for module `$abstract\conv3x3_core'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/danar/tubes/src/kernel_rom.sv
+Parsing SystemVerilog input from `/home/danar/tubes/src/kernel_rom.sv' to AST representation.
+Storing AST representation for module `$abstract\kernel_rom'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/danar/tubes/src/cnn_core.sv
+Parsing SystemVerilog input from `/home/danar/tubes/src/cnn_core.sv' to AST representation.
+Storing AST representation for module `$abstract\cnn_core'.
+Successfully finished Verilog frontend.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\cnn_core'.
+Generating RTLIL representation for module `\cnn_core'.
+
+6.1. Analyzing design hierarchy..
+Top module:  \cnn_core
+
+6.2. Executing AST frontend in derive mode using pre-parsed AST for module `\conv3x3_core'.
+Generating RTLIL representation for module `\conv3x3_core'.
+
+6.3. Executing AST frontend in derive mode using pre-parsed AST for module `\kernel_rom'.
+Generating RTLIL representation for module `\kernel_rom'.
+
+6.4. Analyzing design hierarchy..
+Top module:  \cnn_core
+Used module:     \conv3x3_core
+Used module:     \kernel_rom
+
+6.5. Analyzing design hierarchy..
+Top module:  \cnn_core
+Used module:     \conv3x3_core
+Used module:     \kernel_rom
+Removing unused module `$abstract\cnn_core'.
+Removing unused module `$abstract\kernel_rom'.
+Removing unused module `$abstract\conv3x3_core'.
+Removed 3 unused modules.
+Renaming module cnn_core to cnn_core.
+
+7. Executing ATTRMAP pass (move or copy attributes).
+
+8. Executing TRIBUF pass.
+
+9. Executing HIERARCHY pass (managing design hierarchy).
+
+9.1. Analyzing design hierarchy..
+Top module:  \cnn_core
+Used module:     \conv3x3_core
+Used module:     \kernel_rom
+
+9.2. Analyzing design hierarchy..
+Top module:  \cnn_core
+Used module:     \conv3x3_core
+Used module:     \kernel_rom
+Removed 0 unused modules.
+
+10. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+11. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$/home/danar/tubes/src/cnn_core.sv:88$37 in module cnn_core.
+Marked 2 switch rules as full_case in process $proc$/home/danar/tubes/src/cnn_core.sv:65$24 in module cnn_core.
+Marked 1 switch rules as full_case in process $proc$/home/danar/tubes/src/cnn_core.sv:59$22 in module cnn_core.
+Marked 5 switch rules as full_case in process $proc$/home/danar/tubes/src/cnn_core.sv:46$17 in module cnn_core.
+Marked 3 switch rules as full_case in process $proc$/home/danar/tubes/src/conv3x3_core.sv:77$75 in module conv3x3_core.
+Marked 1 switch rules as full_case in process $proc$/home/danar/tubes/src/conv3x3_core.sv:64$72 in module conv3x3_core.
+Removed 1 dead cases from process $proc$/home/danar/tubes/src/conv3x3_core.sv:53$70 in module conv3x3_core.
+Marked 3 switch rules as full_case in process $proc$/home/danar/tubes/src/conv3x3_core.sv:53$70 in module conv3x3_core.
+Marked 1 switch rules as full_case in process $proc$/home/danar/tubes/src/kernel_rom.sv:8$84 in module kernel_rom.
+Removed a total of 1 dead cases.
+
+12. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 4 redundant assignments.
+Promoted 15 assignments to connections.
+
+13. Executing PROC_INIT pass (extract init attributes).
+
+14. Executing PROC_ARST pass (detect async resets in processes).
+
+15. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~24 debug messages>
+
+16. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+     1/10: $2$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$61
+     2/10: $2$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_DATA[7:0]$60
+     3/10: $2$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_ADDR[1:0]$59
+     4/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$51
+     5/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$50
+     6/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$49
+     7/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$48
+     8/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$54
+     9/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_DATA[7:0]$53
+    10/10: $1$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_ADDR[1:0]$52
+Creating decoders for process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+     1/6: $0\last_win[0:0]
+     2/6: $0\pool_sel[1:0]
+     3/6: $0\ksel_q[1:0]
+     4/6: $0\col[2:0]
+     5/6: $0\row[2:0]
+     6/6: $0\sr[119:0]
+Creating decoders for process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:59$22'.
+     1/1: $0\state[2:0]
+Creating decoders for process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:46$17'.
+     1/5: $5\state_next[2:0]
+     2/5: $4\state_next[2:0]
+     3/5: $3\state_next[2:0]
+     4/5: $2\state_next[2:0]
+     5/5: $1\state_next[2:0]
+Creating decoders for process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+     1/5: $0\v2[0:0]
+     2/5: $0\v1[0:0]
+     3/5: $0\acc[19:0]
+     4/5: $0\idx[3:0]
+     5/5: $0\result[7:0]
+Creating decoders for process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:70$74'.
+Creating decoders for process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:64$72'.
+     1/1: $0\state[1:0]
+Creating decoders for process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:53$70'.
+     1/3: $3\state_next[1:0]
+     2/3: $2\state_next[1:0]
+     3/3: $1\state_next[1:0]
+Creating decoders for process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+     1/3: $1\shamt[4:0]
+     2/3: $1\bias[15:0]
+     3/3: $1\weights[71:0]
+
+17. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\cnn_core.\state_next' from process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:46$17'.
+No latch inferred for signal `\conv3x3_core.\state_next' from process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:53$70'.
+No latch inferred for signal `\kernel_rom.\weights' from process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+No latch inferred for signal `\kernel_rom.\bias' from process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+No latch inferred for signal `\kernel_rom.\shamt' from process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+
+18. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$279' with positive edge clock.
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$280' with positive edge clock.
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$281' with positive edge clock.
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$282' with positive edge clock.
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_ADDR' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$283' with positive edge clock.
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_DATA' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$284' with positive edge clock.
+Creating register for signal `\cnn_core.$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+  created $dff cell `$procdff$285' with positive edge clock.
+Creating register for signal `\cnn_core.\sr' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+  created $dff cell `$procdff$286' with positive edge clock.
+Creating register for signal `\cnn_core.\row' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+  created $dff cell `$procdff$287' with positive edge clock.
+Creating register for signal `\cnn_core.\col' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+  created $dff cell `$procdff$288' with positive edge clock.
+Creating register for signal `\cnn_core.\ksel_q' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+  created $dff cell `$procdff$289' with positive edge clock.
+Creating register for signal `\cnn_core.\pool_sel' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+  created $dff cell `$procdff$290' with positive edge clock.
+Creating register for signal `\cnn_core.\last_win' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+  created $dff cell `$procdff$291' with positive edge clock.
+Creating register for signal `\cnn_core.\state' using process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:59$22'.
+  created $dff cell `$procdff$292' with positive edge clock.
+Creating register for signal `\conv3x3_core.\result' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+  created $dff cell `$procdff$293' with positive edge clock.
+Creating register for signal `\conv3x3_core.\idx' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+  created $dff cell `$procdff$294' with positive edge clock.
+Creating register for signal `\conv3x3_core.\acc' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+  created $dff cell `$procdff$295' with positive edge clock.
+Creating register for signal `\conv3x3_core.\v1' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+  created $dff cell `$procdff$296' with positive edge clock.
+Creating register for signal `\conv3x3_core.\v2' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+  created $dff cell `$procdff$297' with positive edge clock.
+Creating register for signal `\conv3x3_core.\px_q' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:70$74'.
+  created $dff cell `$procdff$298' with positive edge clock.
+Creating register for signal `\conv3x3_core.\w_q' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:70$74'.
+  created $dff cell `$procdff$299' with positive edge clock.
+Creating register for signal `\conv3x3_core.\prod_q' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:70$74'.
+  created $dff cell `$procdff$300' with positive edge clock.
+Creating register for signal `\conv3x3_core.\state' using process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:64$72'.
+  created $dff cell `$procdff$301' with positive edge clock.
+
+19. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+20. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+Removing empty process `cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:88$37'.
+Found and cleaned up 4 empty switches in `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+Removing empty process `cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:65$24'.
+Found and cleaned up 1 empty switch in `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:59$22'.
+Removing empty process `cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:59$22'.
+Found and cleaned up 5 empty switches in `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:46$17'.
+Removing empty process `cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:46$17'.
+Found and cleaned up 7 empty switches in `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+Removing empty process `conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:77$75'.
+Removing empty process `conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:70$74'.
+Found and cleaned up 1 empty switch in `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:64$72'.
+Removing empty process `conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:64$72'.
+Found and cleaned up 3 empty switches in `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:53$70'.
+Removing empty process `conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:53$70'.
+Found and cleaned up 1 empty switch in `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+Removing empty process `kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+Cleaned up 24 empty switches.
+
+21. Executing CHECK pass (checking for obvious problems).
+Checking module cnn_core...
+Checking module conv3x3_core...
+Checking module kernel_rom...
+Found and reported 0 problems.
+
+22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~12 debug messages>
+Optimizing module conv3x3_core.
+<suppressed ~13 debug messages>
+Optimizing module kernel_rom.
+<suppressed ~2 debug messages>
+
+23. Executing FLATTEN pass (flatten design).
+Deleting now unused module conv3x3_core.
+Deleting now unused module kernel_rom.
+<suppressed ~2 debug messages>
+
+24. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+25. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 11 unused cells and 125 unused wires.
+<suppressed ~14 debug messages>
+
+26. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+27. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 156 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 131 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+<suppressed ~75 debug messages>
+Removed a total of 25 cells.
+
+28. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\u_engine.$procmux$250.
+    dead port 2/2 on $mux $flatten\u_engine.$procmux$258.
+    dead port 1/2 on $mux $procmux$101.
+    dead port 2/2 on $mux $procmux$169.
+    dead port 2/2 on $mux $procmux$176.
+    dead port 2/2 on $mux $procmux$184.
+    dead port 2/2 on $mux $procmux$194.
+    dead port 1/2 on $mux $procmux$89.
+    dead port 1/2 on $mux $procmux$95.
+Removed 9 multiplexer ports.
+<suppressed ~83 debug messages>
+
+29. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+    New ctrl vector for $pmux cell $flatten\u_rom.$procmux$266: $auto$opt_reduce.cc:137:opt_pmux$310
+    Consolidated identical input bits for $mux cell $procmux$104:
+      Old ports: A=8'00000000, B=8'11111111, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0]
+      New connections: $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [7:1] = { $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:93$4_EN[7:0]$41 [0] }
+    Consolidated identical input bits for $mux cell $procmux$107:
+      Old ports: A=8'00000000, B=8'11111111, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0]
+      New connections: $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [7:1] = { $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:92$3_EN[7:0]$40 [0] }
+    Consolidated identical input bits for $mux cell $procmux$110:
+      Old ports: A=8'00000000, B=8'11111111, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0]
+      New connections: $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [7:1] = { $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:91$2_EN[7:0]$39 [0] }
+    Consolidated identical input bits for $mux cell $procmux$113:
+      Old ports: A=8'00000000, B=8'11111111, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0]
+      New connections: $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [7:1] = { $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:90$1_EN[7:0]$38 [0] }
+    Consolidated identical input bits for $mux cell $procmux$86:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$86_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$86_Y [0]
+      New connections: $procmux$86_Y [7:1] = { $procmux$86_Y [0] $procmux$86_Y [0] $procmux$86_Y [0] $procmux$86_Y [0] $procmux$86_Y [0] $procmux$86_Y [0] $procmux$86_Y [0] }
+  Optimizing cells in module \cnn_core.
+    Consolidated identical input bits for $mux cell $procmux$116:
+      Old ports: A=$2$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$61, B=8'00000000, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44
+      New ports: A=$procmux$86_Y [0], B=1'0, Y=$0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0]
+      New connections: $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [7:1] = { $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [0] }
+  Optimizing cells in module \cnn_core.
+Performed a total of 7 changes.
+
+30. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 123 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 120 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+31. Executing OPT_DFF pass (perform DFF optimizations).
+
+32. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 0 unused cells and 37 unused wires.
+<suppressed ~1 debug messages>
+
+33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+34. Rerunning OPT passes. (Maybe there is more to do…)
+
+35. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~68 debug messages>
+
+36. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+37. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 120 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+38. Executing OPT_DFF pass (perform DFF optimizations).
+
+39. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+40. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+41. Executing FSM pass (extract and optimize FSM).
+
+41.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register cnn_core.state.
+Not marking cnn_core.u_engine.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+41.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\state' from module `\cnn_core'.
+  found $dff cell for state register: $procdff$292
+  root of input selection tree: $0\state[2:0]
+  found reset state: 3'000 (guessed from mux tree)
+  found ctrl input: \rst_n
+  found state code: 3'000
+  found ctrl input: \done
+  found ctrl input: $eq$/home/danar/tubes/src/cnn_core.sv:43$15_Y
+  found ctrl input: $eq$/home/danar/tubes/src/cnn_core.sv:42$13_Y
+  found ctrl input: \eng_start
+  found ctrl input: \in_ready
+  found ctrl input: \in_valid
+  found ctrl input: \last_win
+  found state code: 3'100
+  found ctrl input: \eng_done
+  found state code: 3'011
+  found state code: 3'010
+  found ctrl input: $logic_and$/home/danar/tubes/src/cnn_core.sv:49$21_Y
+  found state code: 3'001
+  found ctrl output: \in_ready
+  found ctrl output: \eng_start
+  found ctrl output: \done
+  found ctrl output: $eq$/home/danar/tubes/src/cnn_core.sv:42$13_Y
+  found ctrl output: $eq$/home/danar/tubes/src/cnn_core.sv:43$15_Y
+  ctrl inputs: { $logic_and$/home/danar/tubes/src/cnn_core.sv:49$21_Y \eng_done \last_win \in_valid \rst_n }
+  ctrl outputs: { $0\state[2:0] $eq$/home/danar/tubes/src/cnn_core.sv:43$15_Y $eq$/home/danar/tubes/src/cnn_core.sv:42$13_Y \eng_start \done \in_ready }
+  transition:      3'000 5'----0 ->      3'000 8'00000001
+  transition:      3'000 5'0---1 ->      3'000 8'00000001
+  transition:      3'000 5'1---1 ->      3'001 8'00100001
+  transition:      3'100 5'----0 ->      3'000 8'00000010
+  transition:      3'100 5'---01 ->      3'100 8'10000010
+  transition:      3'100 5'---11 ->      3'000 8'00000010
+  transition:      3'010 5'----0 ->      3'000 8'00001000
+  transition:      3'010 5'-0--1 ->      3'010 8'01001000
+  transition:      3'010 5'-1--1 ->      3'011 8'01101000
+  transition:      3'001 5'----0 ->      3'000 8'00000100
+  transition:      3'001 5'----1 ->      3'010 8'01000100
+  transition:      3'011 5'----0 ->      3'000 8'00010000
+  transition:      3'011 5'--0-1 ->      3'000 8'00010000
+  transition:      3'011 5'--1-1 ->      3'100 8'10010000
+
+41.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$311' from module `\cnn_core'.
+
+41.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 12 unused cells and 12 unused wires.
+<suppressed ~14 debug messages>
+
+41.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$311' from module `\cnn_core'.
+  Removing unused output signal $0\state[2:0] [0].
+  Removing unused output signal $0\state[2:0] [1].
+  Removing unused output signal $0\state[2:0] [2].
+
+41.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state$311' from module `\cnn_core' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ----1
+  100 -> ---1-
+  010 -> --1--
+  001 -> -1---
+  011 -> 1----
+
+41.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state$311' from module `cnn_core':
+-------------------------------------
+
+  Information on FSM $fsm$\state$311 (\state):
+
+  Number of input signals:    5
+  Number of output signals:   5
+  Number of state bits:       5
+
+  Input signals:
+    0: \rst_n
+    1: \in_valid
+    2: \last_win
+    3: \eng_done
+    4: $logic_and$/home/danar/tubes/src/cnn_core.sv:49$21_Y
+
+  Output signals:
+    0: \in_ready
+    1: \done
+    2: \eng_start
+    3: $eq$/home/danar/tubes/src/cnn_core.sv:42$13_Y
+    4: $eq$/home/danar/tubes/src/cnn_core.sv:43$15_Y
+
+  State encoding:
+    0:    5'----1  <RESET STATE>
+    1:    5'---1-
+    2:    5'--1--
+    3:    5'-1---
+    4:    5'1----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 5'----0   ->     0 5'00001
+      1:     0 5'0---1   ->     0 5'00001
+      2:     0 5'1---1   ->     3 5'00001
+      3:     1 5'----0   ->     0 5'00010
+      4:     1 5'---11   ->     0 5'00010
+      5:     1 5'---01   ->     1 5'00010
+      6:     2 5'----0   ->     0 5'01000
+      7:     2 5'-0--1   ->     2 5'01000
+      8:     2 5'-1--1   ->     4 5'01000
+      9:     3 5'----0   ->     0 5'00100
+     10:     3 5'----1   ->     2 5'00100
+     11:     4 5'----0   ->     0 5'10000
+     12:     4 5'--0-1   ->     0 5'10000
+     13:     4 5'--1-1   ->     1 5'10000
+
+-------------------------------------
+
+41.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state$311' from module `\cnn_core'.
+
+42. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~2 debug messages>
+
+43. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 130 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+44. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~61 debug messages>
+
+45. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+46. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 130 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+47. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$291 ($dff) from module cnn_core (D = $procmux$124_Y, Q = \last_win, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$363 ($sdff) from module cnn_core (D = $logic_and$/home/danar/tubes/src/cnn_core.sv:76$28_Y, Q = \last_win).
+Adding SRST signal on $procdff$290 ($dff) from module cnn_core (D = $procmux$129_Y, Q = \pool_sel, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$365 ($sdff) from module cnn_core (D = { \row [2] \col [2] }, Q = \pool_sel).
+Adding SRST signal on $procdff$289 ($dff) from module cnn_core (D = $procmux$136_Y, Q = \ksel_q, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$367 ($sdff) from module cnn_core (D = \kernel_sel, Q = \ksel_q).
+Adding SRST signal on $procdff$288 ($dff) from module cnn_core (D = $procmux$144_Y, Q = \col, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$371 ($sdff) from module cnn_core (D = $procmux$142_Y, Q = \col).
+Adding SRST signal on $procdff$287 ($dff) from module cnn_core (D = $procmux$152_Y, Q = \row, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$373 ($sdff) from module cnn_core (D = $ternary$/home/danar/tubes/src/cnn_core.sv:80$35_Y, Q = \row).
+Adding SRST signal on $procdff$286 ($dff) from module cnn_core (D = $procmux$157_Y, Q = \sr, rval = 120'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$377 ($sdff) from module cnn_core (D = { \sr [111:0] \in_data }, Q = \sr).
+Adding SRST signal on $flatten\u_engine.$procdff$301 ($dff) from module cnn_core (D = \u_engine.state_next, Q = \u_engine.state, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$379 ($sdff) from module cnn_core (D = \u_engine.state_next, Q = \u_engine.state).
+Adding SRST signal on $flatten\u_engine.$procdff$297 ($dff) from module cnn_core (D = \u_engine.v1, Q = \u_engine.v2, rval = 1'0).
+Adding SRST signal on $flatten\u_engine.$procdff$296 ($dff) from module cnn_core (D = $flatten\u_engine.$logic_and$/home/danar/tubes/src/conv3x3_core.sv:85$79_Y, Q = \u_engine.v1, rval = 1'0).
+Adding SRST signal on $flatten\u_engine.$procdff$295 ($dff) from module cnn_core (D = $flatten\u_engine.$procmux$212_Y, Q = \u_engine.acc, rval = 20'00000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$389 ($sdff) from module cnn_core (D = $flatten\u_engine.$procmux$212_Y, Q = \u_engine.acc).
+Adding SRST signal on $flatten\u_engine.$procdff$294 ($dff) from module cnn_core (D = $flatten\u_engine.$procmux$223_Y, Q = \u_engine.idx, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$399 ($sdff) from module cnn_core (D = $flatten\u_engine.$procmux$223_Y, Q = \u_engine.idx).
+Adding SRST signal on $flatten\u_engine.$procdff$293 ($dff) from module cnn_core (D = $flatten\u_engine.$procmux$237_Y, Q = \u_engine.result, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$409 ($sdff) from module cnn_core (D = $flatten\u_engine.$procmux$235_Y, Q = \u_engine.result).
+
+48. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 21 unused cells and 27 unused wires.
+<suppressed ~22 debug messages>
+
+49. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~2 debug messages>
+
+50. Rerunning OPT passes. (Maybe there is more to do…)
+
+51. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~34 debug messages>
+
+52. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+53. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 122 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 119 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+54. Executing OPT_DFF pass (perform DFF optimizations).
+
+55. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+56. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+57. Rerunning OPT passes. (Maybe there is more to do…)
+
+58. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~34 debug messages>
+
+59. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+60. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 119 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+61. Executing OPT_DFF pass (perform DFF optimizations).
+
+62. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+63. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+64. Executing WREDUCE pass (reducing word size of cells).
+Removed top 30 address bits (of 32) from memory init port cnn_core.$auto$proc_memwr.cc:45:proc_memwr$302 (pool).
+Removed top 30 address bits (of 32) from memory init port cnn_core.$auto$proc_memwr.cc:45:proc_memwr$303 (pool).
+Removed top 30 address bits (of 32) from memory init port cnn_core.$auto$proc_memwr.cc:45:proc_memwr$304 (pool).
+Removed top 30 address bits (of 32) from memory init port cnn_core.$auto$proc_memwr.cc:45:proc_memwr$305 (pool).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$auto$opt_dff.cc:235:make_patterns_logic$396 ($ne).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$auto$opt_dff.cc:235:make_patterns_logic$384 ($ne).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$auto$fsm_map.cc:77:implement_pattern_cache$347 ($eq).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$auto$fsm_map.cc:77:implement_pattern_cache$338 ($eq).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$auto$fsm_map.cc:77:implement_pattern_cache$333 ($eq).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$auto$fsm_map.cc:77:implement_pattern_cache$329 ($eq).
+Removed top 1 bits (of 3) from port B of cell cnn_core.$ge$/home/danar/tubes/src/cnn_core.sv:49$18 ($ge).
+Removed top 1 bits (of 3) from port B of cell cnn_core.$ge$/home/danar/tubes/src/cnn_core.sv:49$20 ($ge).
+Removed top 2 bits (of 3) from port B of cell cnn_core.$add$/home/danar/tubes/src/cnn_core.sv:80$34 ($add).
+Removed top 2 bits (of 3) from port B of cell cnn_core.$add$/home/danar/tubes/src/cnn_core.sv:82$36 ($add).
+Removed top 7 bits (of 72) from mux cell cnn_core.$flatten\u_rom.$procmux$275 ($pmux).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$flatten\u_rom.$procmux$268_CMP0 ($eq).
+Removed top 2 bits (of 5) from mux cell cnn_core.$flatten\u_rom.$procmux$266 ($mux).
+Removed top 11 bits (of 20) from port B of cell cnn_core.$flatten\u_engine.$gt$/home/danar/tubes/src/conv3x3_core.sv:98$83 ($gt).
+Removed top 3 bits (of 4) from port B of cell cnn_core.$flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:94$82 ($add).
+Removed top 3 bits (of 20) from port B of cell cnn_core.$flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:93$80 ($add).
+Removed top 1 bits (of 2) from port B of cell cnn_core.$flatten\u_engine.$eq$/home/danar/tubes/src/conv3x3_core.sv:85$77 ($eq).
+Removed top 2 bits (of 5) from port B of cell cnn_core.$flatten\u_engine.$sshr$/home/danar/tubes/src/conv3x3_core.sv:47$67 ($sshr).
+Converting cell cnn_core.$flatten\u_engine.$mul$/home/danar/tubes/src/conv3x3_core.sv:44$66 ($mul) from unsigned to signed.
+Removed top 8 bits (of 17) from port A of cell cnn_core.$flatten\u_engine.$mul$/home/danar/tubes/src/conv3x3_core.sv:44$66 ($mul).
+Removed top 9 bits (of 17) from port B of cell cnn_core.$flatten\u_engine.$mul$/home/danar/tubes/src/conv3x3_core.sv:44$66 ($mul).
+Removed top 24 bits (of 32) from port B of cell cnn_core.$flatten\u_engine.$shiftx$/home/danar/tubes/src/conv3x3_core.sv:41$65 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell cnn_core.$flatten\u_engine.$shiftx$/home/danar/tubes/src/conv3x3_core.sv:40$63 ($shiftx).
+Removed top 2 bits (of 5) from wire cnn_core.k_shamt.
+Removed top 7 bits (of 72) from wire cnn_core.k_weights.
+Removed top 10 bits (of 120) from wire cnn_core.sr.
+
+65. Executing PEEPOPT pass (run peephole optimizers).
+
+66. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+67. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module cnn_core:
+  creating $macc model for $add$/home/danar/tubes/src/cnn_core.sv:80$34 ($add).
+  creating $macc model for $add$/home/danar/tubes/src/cnn_core.sv:82$36 ($add).
+  creating $macc model for $flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:93$80 ($add).
+  creating $macc model for $flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:94$82 ($add).
+  creating $macc model for $flatten\u_engine.$mul$/home/danar/tubes/src/conv3x3_core.sv:44$66 ($mul).
+  creating $alu model for $macc $flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:94$82.
+  creating $alu model for $macc $flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:93$80.
+  creating $alu model for $macc $add$/home/danar/tubes/src/cnn_core.sv:82$36.
+  creating $alu model for $macc $add$/home/danar/tubes/src/cnn_core.sv:80$34.
+  creating $macc cell for $flatten\u_engine.$mul$/home/danar/tubes/src/conv3x3_core.sv:44$66: $auto$alumacc.cc:382:replace_macc$414
+  creating $alu model for $flatten\u_engine.$gt$/home/danar/tubes/src/conv3x3_core.sv:98$83 ($gt): new $alu
+  creating $alu model for $flatten\u_engine.$le$/home/danar/tubes/src/conv3x3_core.sv:85$78 ($le): new $alu
+  creating $alu model for $ge$/home/danar/tubes/src/cnn_core.sv:49$18 ($ge): new $alu
+  creating $alu model for $ge$/home/danar/tubes/src/cnn_core.sv:49$20 ($ge): new $alu
+  creating $alu model for $gt$/home/danar/tubes/src/cnn_core.sv:94$57 ($gt): new $alu
+  creating $alu cell for $gt$/home/danar/tubes/src/cnn_core.sv:94$57: $auto$alumacc.cc:512:replace_alu$420
+  creating $alu cell for $ge$/home/danar/tubes/src/cnn_core.sv:49$20: $auto$alumacc.cc:512:replace_alu$431
+  creating $alu cell for $ge$/home/danar/tubes/src/cnn_core.sv:49$18: $auto$alumacc.cc:512:replace_alu$444
+  creating $alu cell for $flatten\u_engine.$le$/home/danar/tubes/src/conv3x3_core.sv:85$78: $auto$alumacc.cc:512:replace_alu$457
+  creating $alu cell for $flatten\u_engine.$gt$/home/danar/tubes/src/conv3x3_core.sv:98$83: $auto$alumacc.cc:512:replace_alu$466
+  creating $alu cell for $add$/home/danar/tubes/src/cnn_core.sv:80$34: $auto$alumacc.cc:512:replace_alu$479
+  creating $alu cell for $add$/home/danar/tubes/src/cnn_core.sv:82$36: $auto$alumacc.cc:512:replace_alu$482
+  creating $alu cell for $flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:93$80: $auto$alumacc.cc:512:replace_alu$485
+  creating $alu cell for $flatten\u_engine.$add$/home/danar/tubes/src/conv3x3_core.sv:94$82: $auto$alumacc.cc:512:replace_alu$488
+  created 9 $alu and 1 $macc cells.
+
+68. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module cnn_core that may be considered for resource sharing.
+  Analyzing resource sharing options for $memrd$\pool$/home/danar/tubes/src/cnn_core.sv:94$56 ($memrd):
+    Found 1 activation_patterns using ctrl signal $logic_or$/home/danar/tubes/src/cnn_core.sv:89$47_Y.
+    No candidates found.
+  Analyzing resource sharing options for $flatten\u_engine.$sshr$/home/danar/tubes/src/conv3x3_core.sv:47$67 ($sshr):
+    Found 2 activation_patterns using ctrl signal { \u_engine.acc [19] $auto$rtlil.cc:3337:Not$478 }.
+    No candidates found.
+
+69. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~1 debug messages>
+
+70. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 141 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+71. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~34 debug messages>
+
+72. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+73. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 141 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+74. Executing OPT_DFF pass (perform DFF optimizations).
+
+75. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 1 unused cells and 6 unused wires.
+<suppressed ~2 debug messages>
+
+76. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+77. Rerunning OPT passes. (Maybe there is more to do…)
+
+78. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~34 debug messages>
+
+79. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+80. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 140 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+81. Executing OPT_DFF pass (perform DFF optimizations).
+
+82. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+83. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+84. Executing MEMORY pass.
+
+84.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+84.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 6 transformations.
+
+84.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing cnn_core.pool write port 0.
+  Analyzing cnn_core.pool write port 1.
+  Analyzing cnn_core.pool write port 2.
+  Analyzing cnn_core.pool write port 3.
+  Analyzing cnn_core.pool write port 4.
+
+84.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+84.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\pool'[0] in module `\cnn_core': no output FF found.
+Checking read port `\pool'[1] in module `\cnn_core': no output FF found.
+Checking read port address `\pool'[0] in module `\cnn_core': merged address FF to cell.
+Checking read port address `\pool'[1] in module `\cnn_core': no address FF found.
+
+84.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+84.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory cnn_core.pool by address:
+Consolidating write ports of memory cnn_core.pool by address:
+  Merging ports 0, 1 (address 2'00).
+  Merging ports 0, 2 (address 2'00).
+Consolidating write ports of memory cnn_core.pool by address:
+Consolidating write ports of memory cnn_core.pool using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 8: ports 1, 2.
+  Common input cone for all EN signals: 12 cells.
+  Size of unconstrained SAT problem: 252 variables, 647 clauses
+  Merging port 2 into port 1.
+
+84.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+84.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+84.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+85. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+86. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~19 debug messages>
+
+87. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 132 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+88. Executing OPT_DFF pass (perform DFF optimizations).
+
+89. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 0 unused cells and 18 unused wires.
+<suppressed ~1 debug messages>
+
+90. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \pool in module \cnn_core:
+  created 4 $dff cells and 0 static cells of width 8.
+Extracted addr FF from read port 0 of cnn_core.pool: $\pool$rdreg[0]
+  read interface: 1 $dff and 6 $mux cells.
+  write interface: 8 write mux blocks.
+
+91. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~10 debug messages>
+
+92. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 159 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+93. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $auto$memory_share.cc:454:consolidate_wr_using_sat$506: $0$memwr$\pool$/home/danar/tubes/src/cnn_core.sv:95$5_EN[7:0]$44 [7] -> 1'1
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~51 debug messages>
+
+94. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+    Consolidated identical input bits for $mux cell $flatten\u_rom.$procmux$266:
+      Old ports: A=3'100, B=3'000, Y=\k_shamt
+      New ports: A=1'1, B=1'0, Y=\k_shamt [2]
+      New connections: \k_shamt [1:0] = 2'00
+    Consolidated identical input bits for $pmux cell $flatten\u_rom.$procmux$275:
+      Old ports: A=65'10000001000000001000000100000010000000010000000010000001000000001, B=195'100000000111111110000001000000000111111100000000100000000111111111000000100000000100000000000000000000000011111111111111101111111101111111100000000111111110000010111111111000000001111111100000000, Y=\k_weights
+      New ports: A=10'0101001001, B=30'101100001100001110110111011100, Y={ \k_weights [49] \k_weights [34] \k_weights [26:25] \k_weights [17] \k_weights [10:8] \k_weights [1:0] }
+      New connections: { \k_weights [64:50] \k_weights [48:35] \k_weights [33:27] \k_weights [24:18] \k_weights [16:11] \k_weights [7:2] } = { \k_weights [0] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [9:8] \k_weights [49] \k_weights [49] \k_weights [49] \k_weights [49] \k_weights [49] \k_weights [49] \k_weights [0] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [8] \k_weights [25] \k_weights [8] 6'000000 \k_weights [8] \k_weights [26] \k_weights [26] \k_weights [26] \k_weights [26] \k_weights [26] \k_weights [8] \k_weights [17] \k_weights [17] \k_weights [17] \k_weights [17] \k_weights [17] \k_weights [17] \k_weights [0] \k_weights [10] \k_weights [10] \k_weights [10] \k_weights [10] \k_weights [10] \k_weights [1] \k_weights [1] \k_weights [1] \k_weights [1] \k_weights [1] \k_weights [1] }
+  Optimizing cells in module \cnn_core.
+Performed a total of 2 changes.
+
+95. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 159 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+96. Executing OPT_SHARE pass.
+
+97. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $\pool$rdreg[0] ($dff) from module cnn_core (D = $auto$rtlil.cc:3472:Mux$495, Q = $\pool$rdreg[0]$q, rval = 2'00).
+
+98. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 1 unused cells and 20 unused wires.
+<suppressed ~2 debug messages>
+
+99. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~2 debug messages>
+
+100. Rerunning OPT passes. (Maybe there is more to do…)
+
+101. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+102. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+103. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 158 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+104. Executing OPT_SHARE pass.
+
+105. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\pool[3]$523 ($dff) from module cnn_core (D = $auto$rtlil.cc:3472:Mux$504, Q = \pool[3]).
+Adding EN signal on $memory\pool[2]$521 ($dff) from module cnn_core (D = $memory\pool$wrmux[2][1][0]$y$582, Q = \pool[2]).
+Adding EN signal on $memory\pool[1]$519 ($dff) from module cnn_core (D = $memory\pool$wrmux[1][1][0]$y$570, Q = \pool[1]).
+Adding EN signal on $memory\pool[0]$517 ($dff) from module cnn_core (D = $memory\pool$wrmux[0][1][0]$y$558, Q = \pool[0]).
+
+106. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+107. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~6 debug messages>
+
+108. Rerunning OPT passes. (Maybe there is more to do…)
+
+109. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~37 debug messages>
+
+110. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+111. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 157 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+112. Executing OPT_SHARE pass.
+
+113. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$601 ($dffe) from module cnn_core (D = $auto$rtlil.cc:3472:Mux$504, Q = \pool[0], rval = 8'00000000).
+Adding SRST signal on $auto$ff.cc:337:slice$598 ($dffe) from module cnn_core (D = $auto$rtlil.cc:3472:Mux$504, Q = \pool[1], rval = 8'00000000).
+Adding SRST signal on $auto$ff.cc:337:slice$595 ($dffe) from module cnn_core (D = $auto$rtlil.cc:3472:Mux$504, Q = \pool[2], rval = 8'00000000).
+
+114. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 3 unused cells and 6 unused wires.
+<suppressed ~4 debug messages>
+
+115. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+116. Rerunning OPT passes. (Maybe there is more to do…)
+
+117. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+118. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+119. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 154 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+120. Executing OPT_SHARE pass.
+
+121. Executing OPT_DFF pass (perform DFF optimizations).
+
+122. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+123. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+124. Executing TECHMAP pass (map to technology primitives).
+
+124.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+124.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$70f4311b04f9deba28127d9670abb3171f994426\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$constmap:ee9986aa12439831ae20c5afbfa06e448e2a6c33$paramod$4769894b1c3e3f6edb946250b6791aec5e01f3da\_90_shift_ops_shr_shl_sshl_sshr for cells of type $sshr.
+Using template $paramod$49b2bb935b2887c5dc8e8e641073dc9098e6b13b\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$a1bc51c02ce12ac21eb18988e83292af48ed7d72\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add { 1'0 \u_engine.px_q } * \u_engine.w_q (9x8 bits, signed)
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using template $paramod$effaf36432c334223db2ff0ecd7fefb10188d957\_90_pmux for cells of type $pmux.
+Using template $paramod$97565c3687be688407d1272a293bd9d0ae6852dc\_90_pmux for cells of type $pmux.
+Using template $paramod$constmap:87b9a08b9f1a2bc2c84d3e35491cd621f6691aed$paramod$7f3770611668623e30460e3c2aec37d3972dc1d3\_90_shift_shiftx for cells of type $shiftx.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 72 of port A: 1'0
+  Constant input on bit 73 of port A: 1'0
+  Constant input on bit 74 of port A: 1'0
+  Constant input on bit 75 of port A: 1'0
+  Constant input on bit 76 of port A: 1'0
+  Constant input on bit 77 of port A: 1'0
+  Constant input on bit 78 of port A: 1'0
+  Constant input on bit 79 of port A: 1'0
+  Constant input on bit 80 of port A: 1'0
+  Constant input on bit 81 of port A: 1'0
+  Constant input on bit 82 of port A: 1'0
+  Constant input on bit 83 of port A: 1'0
+  Constant input on bit 84 of port A: 1'0
+  Constant input on bit 85 of port A: 1'0
+  Constant input on bit 86 of port A: 1'0
+  Constant input on bit 87 of port A: 1'0
+  Constant input on bit 88 of port A: 1'0
+  Constant input on bit 89 of port A: 1'0
+  Constant input on bit 90 of port A: 1'0
+  Constant input on bit 91 of port A: 1'0
+  Constant input on bit 92 of port A: 1'0
+  Constant input on bit 93 of port A: 1'0
+  Constant input on bit 94 of port A: 1'0
+  Constant input on bit 95 of port A: 1'0
+  Constant input on bit 0 of port B: 1'0
+  Constant input on bit 1 of port B: 1'0
+  Constant input on bit 2 of port B: 1'0
+  Constant input on bit 7 of port B: 1'0
+Creating constmapped module `$paramod$constmap:ffe928b425ab6afe024ed25d1831c671406f8273$paramod$7f3770611668623e30460e3c2aec37d3972dc1d3\_90_shift_shiftx'.
+
+124.31. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:ffe928b425ab6afe024ed25d1831c671406f8273$paramod$7f3770611668623e30460e3c2aec37d3972dc1d3\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$1736.
+    dead port 1/2 on $mux $procmux$1733.
+    dead port 2/2 on $mux $procmux$1733.
+    dead port 1/2 on $mux $procmux$1730.
+    dead port 1/2 on $mux $procmux$1727.
+    dead port 2/2 on $mux $procmux$1727.
+    dead port 1/2 on $mux $procmux$1724.
+    dead port 1/2 on $mux $procmux$1721.
+    dead port 2/2 on $mux $procmux$1721.
+    dead port 2/2 on $mux $procmux$1715.
+    dead port 2/2 on $mux $procmux$1709.
+    dead port 2/2 on $mux $procmux$1703.
+    dead port 2/2 on $mux $procmux$1697.
+Removed 13 multiplexer ports.
+<suppressed ~1123 debug messages>
+
+124.32. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:ffe928b425ab6afe024ed25d1831c671406f8273$paramod$7f3770611668623e30460e3c2aec37d3972dc1d3\_90_shift_shiftx.
+<suppressed ~3 debug messages>
+Removed 0 unused cells and 16 unused wires.
+Using template $paramod$constmap:ffe928b425ab6afe024ed25d1831c671406f8273$paramod$7f3770611668623e30460e3c2aec37d3972dc1d3\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod$3bb72ad0665cdca279bbc49ed6a39f403f16497f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1395 debug messages>
+
+125. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~2168 debug messages>
+
+126. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 2068 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1937 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1841 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1758 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1692 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1688 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1664 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1662 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+<suppressed ~1218 debug messages>
+Removed a total of 406 cells.
+
+127. Executing OPT_DFF pass (perform DFF optimizations).
+
+128. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 405 unused cells and 755 unused wires.
+<suppressed ~406 debug messages>
+
+129. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~1 debug messages>
+
+130. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 1256 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+131. Executing OPT_DFF pass (perform DFF optimizations).
+
+132. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+133. Executing ABC pass (technology mapping using ABC).
+
+133.1. Extracting gate netlist of module `\cnn_core' to `<abc-temp-dir>/input.blif'..
+Replacing 10 occurrences of constant undef bits with constant zero bits
+
+133.1.1. Executed ABC.
+Extracted 1019 gates and 1212 wires to a netlist network with 190 inputs and 109 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-QhCfQE/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+133.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       49
+ABC RESULTS:            ANDNOT cells:      287
+ABC RESULTS:               MUX cells:      155
+ABC RESULTS:              NAND cells:       42
+ABC RESULTS:               NOR cells:       45
+ABC RESULTS:               NOT cells:       50
+ABC RESULTS:                OR cells:      116
+ABC RESULTS:             ORNOT cells:       42
+ABC RESULTS:              XNOR cells:       42
+ABC RESULTS:               XOR cells:      140
+ABC RESULTS:        internal signals:      913
+ABC RESULTS:           input signals:      190
+ABC RESULTS:          output signals:      109
+Removing temp directory.
+Removing global temp directory.
+
+134. Executing OPT pass (performing simple optimizations).
+
+134.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+<suppressed ~71 debug messages>
+
+134.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 1205 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1194 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Computing hashes of 1193 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+134.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+134.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 4 unused cells and 599 unused wires.
+<suppressed ~9 debug messages>
+
+134.5. Finished fast OPT passes.
+
+135. Executing HIERARCHY pass (managing design hierarchy).
+
+135.1. Analyzing design hierarchy..
+Top module:  \cnn_core
+
+135.2. Analyzing design hierarchy..
+Top module:  \cnn_core
+Removed 0 unused modules.
+
+136. Executing CHECK pass (checking for obvious problems).
+Checking module cnn_core...
+Found and reported 0 problems.
+
+137. Printing statistics.
+
+=== cnn_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      972 wires
+     1923 wire bits
+       60 public wires
+     1010 public wire bits
+       10 ports
+       26 port bits
+     1189 cells
+      280   $_ANDNOT_
+       48   $_AND_
+        8   $_DFFE_PP_
+       34   $_DFF_P_
+      155   $_MUX_
+       42   $_NAND_
+       43   $_NOR_
+       45   $_NOT_
+       41   $_ORNOT_
+      116   $_OR_
+       24   $_SDFFCE_PN0P_
+      165   $_SDFFE_PN0P_
+        4   $_SDFF_PN0_
+       42   $_XNOR_
+      140   $_XOR_
+        2   $scopeinfo
+
+138. Executing OPT pass (performing simple optimizations).
+
+138.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+138.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 1189 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+138.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cnn_core..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+138.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cnn_core.
+Performed a total of 0 changes.
+
+138.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cnn_core'.
+Computing hashes of 1189 cells of `\cnn_core'.
+Finding duplicate cells in `\cnn_core'.
+Removed a total of 0 cells.
+
+138.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+138.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+
+138.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cnn_core.
+
+138.9. Finished fast OPT passes. (There is nothing left to do.)
+
+139. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 2 unused cells and 23 unused wires.
+<suppressed ~25 debug messages>
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/e7b45dad5fc04bf7b8e5facc48e400e5.lib ",
+   "modules": {
+      "\\cnn_core": {
+         "num_wires":         949,
+         "num_wire_bits":     1323,
+         "num_pub_wires":     37,
+         "num_pub_wire_bits": 410,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1187,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 280,
+            "$_AND_": 48,
+            "$_DFFE_PP_": 8,
+            "$_DFF_P_": 34,
+            "$_MUX_": 155,
+            "$_NAND_": 42,
+            "$_NOR_": 43,
+            "$_NOT_": 45,
+            "$_ORNOT_": 41,
+            "$_OR_": 116,
+            "$_SDFFCE_PN0P_": 24,
+            "$_SDFFE_PN0P_": 165,
+            "$_SDFF_PN0_": 4,
+            "$_XNOR_": 42,
+            "$_XOR_": 140
+         }
+      }
+   },
+      "design": {
+         "num_wires":         949,
+         "num_wire_bits":     1323,
+         "num_pub_wires":     37,
+         "num_pub_wire_bits": 410,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1187,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 280,
+            "$_AND_": 48,
+            "$_DFFE_PP_": 8,
+            "$_DFF_P_": 34,
+            "$_MUX_": 155,
+            "$_NAND_": 42,
+            "$_NOR_": 43,
+            "$_NOT_": 45,
+            "$_ORNOT_": 41,
+            "$_OR_": 116,
+            "$_SDFFCE_PN0P_": 24,
+            "$_SDFFE_PN0P_": 165,
+            "$_SDFF_PN0_": 4,
+            "$_XNOR_": 42,
+            "$_XOR_": 140
+         }
+      }
+}
+
+140. Printing statistics.
+
+=== cnn_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      949 wires
+     1323 wire bits
+       37 public wires
+      410 public wire bits
+       10 ports
+       26 port bits
+     1187 cells
+      280   $_ANDNOT_
+       48   $_AND_
+        8   $_DFFE_PP_
+       34   $_DFF_P_
+      155   $_MUX_
+       42   $_NAND_
+       43   $_NOR_
+       45   $_NOT_
+       41   $_ORNOT_
+      116   $_OR_
+       24   $_SDFFCE_PN0P_
+      165   $_SDFFE_PN0P_
+        4   $_SDFF_PN0_
+       42   $_XNOR_
+      140   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFFE_PP_ is unknown!
+   Area for cell type $_DFF_P_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFFCE_PN0P_ is unknown!
+   Area for cell type $_SDFFE_PN0P_ is unknown!
+   Area for cell type $_SDFF_PN0_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+141. Executing TECHMAP pass (map to technology primitives).
+
+141.1. Executing Verilog-2005 frontend: /home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+141.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+142. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+143. Executing TECHMAP pass (map to technology primitives).
+
+143.1. Executing Verilog-2005 frontend: /home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/home/danar/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+143.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+144. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+145. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+145.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\cnn_core':
+  mapped 235 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_2 cells.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/e7b45dad5fc04bf7b8e5facc48e400e5.lib ",
+   "modules": {
+      "\\cnn_core": {
+         "num_wires":         1339,
+         "num_wire_bits":     1713,
+         "num_pub_wires":     37,
+         "num_pub_wire_bits": 410,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1577,
+         "num_submodules":       0,
+         "area":              4998.544000,
+         "sequential_area":    4998.544000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 280,
+            "$_AND_": 48,
+            "$_MUX_": 545,
+            "$_NAND_": 42,
+            "$_NOR_": 43,
+            "$_NOT_": 45,
+            "$_ORNOT_": 41,
+            "$_OR_": 116,
+            "$_XNOR_": 42,
+            "$_XOR_": 140,
+            "sky130_fd_sc_hd__dfxtp_2": 235
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1339,
+         "num_wire_bits":     1713,
+         "num_pub_wires":     37,
+         "num_pub_wire_bits": 410,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1577,
+         "num_submodules":       0,
+         "area":              4998.544000,
+         "sequential_area":    4998.544000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 280,
+            "$_AND_": 48,
+            "$_MUX_": 545,
+            "$_NAND_": 42,
+            "$_NOR_": 43,
+            "$_NOT_": 45,
+            "$_ORNOT_": 41,
+            "$_OR_": 116,
+            "$_XNOR_": 42,
+            "$_XOR_": 140,
+            "sky130_fd_sc_hd__dfxtp_2": 235
+         }
+      }
+}
+
+146. Printing statistics.
+
+=== cnn_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1339        - wires
+     1713        - wire bits
+       37        - public wires
+      410        - public wire bits
+       10        - ports
+       26        - port bits
+     1577    5E+03 cells
+      280        -   $_ANDNOT_
+       48        -   $_AND_
+      545        -   $_MUX_
+       42        -   $_NAND_
+       43        -   $_NOR_
+       45        -   $_NOT_
+       41        -   $_ORNOT_
+      116        -   $_OR_
+       42        -   $_XNOR_
+      140        -   $_XOR_
+      235    5E+03   sky130_fd_sc_hd__dfxtp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\cnn_core': 4998.544000
+     of which used for sequential elements: 4998.544000 (100.00%)
+
+[INFO] Using generated ABC script '/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/06-yosys-synthesis/AREA_0.abc'…
+
+147. Executing ABC pass (technology mapping using ABC).
+
+147.1. Extracting gate netlist of module `\cnn_core' to `/tmp/yosys-abc-UbWx91/input.blif'..
+
+147.1.1. Executed ABC.
+Extracted 1342 gates and 1592 wires to a netlist network with 249 inputs and 244 outputs.
+Running ABC script: /tmp/yosys-abc-UbWx91/abc.script
+ABC: ======== ABC command line "source /tmp/yosys-abc-UbWx91/abc.script"
+ABC: + read_blif /tmp/yosys-abc-UbWx91/input.blif 
+ABC: + read_lib -w /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/e7b45dad5fc04bf7b8e5facc48e400e5.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.07 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/e7b45dad5fc04bf7b8e5facc48e400e5.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.12 sec
+ABC: Memory =    9.54 MB. Time =     0.12 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: WireLoad = "none"  Gates =    898 (  4.3 %)   Cap = 13.6 ff (  2.7 %)   Area =     8067.74 ( 89.6 %)   Delay =  3455.86 ps  (  2.6 %)               
+ABC: Path  0 --     222 : 0   28 pi                       A =   0.00  Df = 271.8 -141.4 ps  S = 398.2 ps  Cin =  0.0 ff  Cout =  87.0 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     704 : 3    2 sky130_fd_sc_hd__or3b_2  A =   8.76  Df = 773.4 -384.0 ps  S =  91.4 ps  Cin =  1.5 ff  Cout =   7.1 ff  Cmax = 269.2 ff  G =  452  
+ABC: Path  2 --     705 : 3    2 sky130_fd_sc_hd__a21o_2  A =   8.76  Df = 993.6 -490.2 ps  S =  33.9 ps  Cin =  2.4 ff  Cout =   2.9 ff  Cmax = 309.5 ff  G =  118  
+ABC: Path  3 --     707 : 2    2 sky130_fd_sc_hd__and2_2  A =   7.51  Df =1174.7 -159.9 ps  S =  73.1 ps  Cin =  1.5 ff  Cout =  10.5 ff  Cmax = 303.0 ff  G =  693  
+ABC: Path  4 --     710 : 2    2 sky130_fd_sc_hd__xnor2_2 A =  16.27  Df =1399.7 -215.9 ps  S = 220.1 ps  Cin =  8.5 ff  Cout =  13.2 ff  Cmax = 121.8 ff  G =  149  
+ABC: Path  5 --     712 : 2    2 sky130_fd_sc_hd__xnor2_2 A =  16.27  Df =1621.8 -225.0 ps  S = 225.4 ps  Cin =  8.5 ff  Cout =  13.6 ff  Cmax = 121.8 ff  G =  154  
+ABC: Path  6 --     714 : 2    2 sky130_fd_sc_hd__xnor2_2 A =  16.27  Df =1835.3 -214.6 ps  S = 184.6 ps  Cin =  8.5 ff  Cout =  10.1 ff  Cmax = 121.8 ff  G =  114  
+ABC: Path  7 --     716 : 2    2 sky130_fd_sc_hd__xor2_2  A =  16.27  Df =2023.8 -246.9 ps  S = 134.3 ps  Cin =  8.6 ff  Cout =   6.3 ff  Cmax = 130.0 ff  G =   69  
+ABC: Path  8 --     717 : 3    2 sky130_fd_sc_hd__a21oi_2 A =   8.76  Df =2064.5 -192.2 ps  S =  83.2 ps  Cin =  4.6 ff  Cout =   3.0 ff  Cmax = 128.2 ff  G =   63  
+ABC: Path  9 --     719 : 2    1 sky130_fd_sc_hd__or2_2   A =   6.26  Df =2373.8  -38.0 ps  S =  71.0 ps  Cin =  1.5 ff  Cout =   8.5 ff  Cmax = 299.4 ff  G =  562  
+ABC: Path 10 --     720 : 2    2 sky130_fd_sc_hd__xor2_2  A =  16.27  Df =2528.9  -36.8 ps  S = 140.2 ps  Cin =  8.6 ff  Cout =   7.2 ff  Cmax = 130.0 ff  G =   78  
+ABC: Path 11 --     721 : 3    2 sky130_fd_sc_hd__nor3_2  A =  10.01  Df =2672.6 -118.3 ps  S = 179.7 ps  Cin =  4.4 ff  Cout =   7.0 ff  Cmax =  92.5 ff  G =  154  
+ABC: Path 12 --     725 : 2    3 sky130_fd_sc_hd__nor2_2  A =   6.26  Df =3021.4 -268.0 ps  S = 147.5 ps  Cin =  4.4 ff  Cout =  11.2 ff  Cmax = 141.9 ff  G =  237  
+ABC: Path 13 --     750 : 3    1 sky130_fd_sc_hd__or3_2   A =   7.51  Df =3184.7  -34.2 ps  S =  69.3 ps  Cin =  1.5 ff  Cout =   1.5 ff  Cmax = 310.4 ff  G =   96  
+ABC: Path 14 --     751 : 2    1 sky130_fd_sc_hd__and2_2  A =   7.51  Df =3455.9  -69.3 ps  S = 181.3 ps  Cin =  1.5 ff  Cout =  33.4 ff  Cmax = 303.0 ff  G = 2288  
+ABC: Start-point = pi221 (\u_engine.w_ext [16]).  End-point = po11 (\u_engine.prod [10]).
+ABC: netlist                       : i/o =  249/  244  lat =    0  nd =   898  edge =   2642  area =8069.16  delay =14.00  lev = 14
+ABC: + write_blif /tmp/yosys-abc-UbWx91/output.blif 
+
+147.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       47
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       46
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a32o_2 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       24
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__and4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       39
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:       77
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand4_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:       39
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:      129
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:      150
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:       11
+ABC RESULTS:        internal signals:     1099
+ABC RESULTS:           input signals:      249
+ABC RESULTS:          output signals:      244
+Removing temp directory.
+Removing global temp directory.
+
+148. Executing SETUNDEF pass (replace undef values with defined constants).
+
+149. Executing HILOMAP pass (mapping to constant drivers).
+
+150. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+151. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cnn_core..
+Removed 36 unused cells and 1748 unused wires.
+<suppressed ~161 debug messages>
+
+152. Executing INSBUF pass (insert buffer cells for connected wires).
+
+153. Executing CHECK pass (checking for obvious problems).
+Checking module cnn_core...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/e7b45dad5fc04bf7b8e5facc48e400e5.lib ",
+   "modules": {
+      "\\cnn_core": {
+         "num_wires":         1132,
+         "num_wire_bits":     1148,
+         "num_pub_wires":     270,
+         "num_pub_wire_bits": 286,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1133,
+         "num_submodules":       0,
+         "area":              13066.281600,
+         "sequential_area":    4998.544000,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a211o_2": 5,
+            "sky130_fd_sc_hd__a211oi_2": 5,
+            "sky130_fd_sc_hd__a21bo_2": 11,
+            "sky130_fd_sc_hd__a21boi_2": 3,
+            "sky130_fd_sc_hd__a21o_2": 47,
+            "sky130_fd_sc_hd__a21oi_2": 22,
+            "sky130_fd_sc_hd__a221o_2": 15,
+            "sky130_fd_sc_hd__a221oi_2": 1,
+            "sky130_fd_sc_hd__a22o_2": 46,
+            "sky130_fd_sc_hd__a22oi_2": 3,
+            "sky130_fd_sc_hd__a2bb2o_2": 1,
+            "sky130_fd_sc_hd__a31o_2": 6,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 22,
+            "sky130_fd_sc_hd__and2_2": 25,
+            "sky130_fd_sc_hd__and2b_2": 5,
+            "sky130_fd_sc_hd__and3_2": 24,
+            "sky130_fd_sc_hd__and3b_2": 3,
+            "sky130_fd_sc_hd__and4_2": 8,
+            "sky130_fd_sc_hd__and4b_2": 1,
+            "sky130_fd_sc_hd__and4bb_2": 1,
+            "sky130_fd_sc_hd__dfxtp_2": 235,
+            "sky130_fd_sc_hd__inv_2": 39,
+            "sky130_fd_sc_hd__mux2_1": 29,
+            "sky130_fd_sc_hd__mux4_2": 19,
+            "sky130_fd_sc_hd__nand2_2": 77,
+            "sky130_fd_sc_hd__nand2b_2": 6,
+            "sky130_fd_sc_hd__nand3_2": 23,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nand4_2": 5,
+            "sky130_fd_sc_hd__nor2_2": 39,
+            "sky130_fd_sc_hd__nor3_2": 2,
+            "sky130_fd_sc_hd__nor3b_2": 1,
+            "sky130_fd_sc_hd__nor4_2": 1,
+            "sky130_fd_sc_hd__o211a_2": 129,
+            "sky130_fd_sc_hd__o211ai_2": 4,
+            "sky130_fd_sc_hd__o21a_2": 27,
+            "sky130_fd_sc_hd__o21ai_2": 16,
+            "sky130_fd_sc_hd__o21ba_2": 8,
+            "sky130_fd_sc_hd__o21bai_2": 2,
+            "sky130_fd_sc_hd__o221a_2": 2,
+            "sky130_fd_sc_hd__o22a_2": 4,
+            "sky130_fd_sc_hd__o22ai_2": 2,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__o32a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 150,
+            "sky130_fd_sc_hd__or3_2": 8,
+            "sky130_fd_sc_hd__or3b_2": 5,
+            "sky130_fd_sc_hd__or4_2": 3,
+            "sky130_fd_sc_hd__or4b_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 27,
+            "sky130_fd_sc_hd__xor2_2": 11
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1132,
+         "num_wire_bits":     1148,
+         "num_pub_wires":     270,
+         "num_pub_wire_bits": 286,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1133,
+         "num_submodules":       0,
+         "area":              13066.281600,
+         "sequential_area":    4998.544000,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a211o_2": 5,
+            "sky130_fd_sc_hd__a211oi_2": 5,
+            "sky130_fd_sc_hd__a21bo_2": 11,
+            "sky130_fd_sc_hd__a21boi_2": 3,
+            "sky130_fd_sc_hd__a21o_2": 47,
+            "sky130_fd_sc_hd__a21oi_2": 22,
+            "sky130_fd_sc_hd__a221o_2": 15,
+            "sky130_fd_sc_hd__a221oi_2": 1,
+            "sky130_fd_sc_hd__a22o_2": 46,
+            "sky130_fd_sc_hd__a22oi_2": 3,
+            "sky130_fd_sc_hd__a2bb2o_2": 1,
+            "sky130_fd_sc_hd__a31o_2": 6,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 22,
+            "sky130_fd_sc_hd__and2_2": 25,
+            "sky130_fd_sc_hd__and2b_2": 5,
+            "sky130_fd_sc_hd__and3_2": 24,
+            "sky130_fd_sc_hd__and3b_2": 3,
+            "sky130_fd_sc_hd__and4_2": 8,
+            "sky130_fd_sc_hd__and4b_2": 1,
+            "sky130_fd_sc_hd__and4bb_2": 1,
+            "sky130_fd_sc_hd__dfxtp_2": 235,
+            "sky130_fd_sc_hd__inv_2": 39,
+            "sky130_fd_sc_hd__mux2_1": 29,
+            "sky130_fd_sc_hd__mux4_2": 19,
+            "sky130_fd_sc_hd__nand2_2": 77,
+            "sky130_fd_sc_hd__nand2b_2": 6,
+            "sky130_fd_sc_hd__nand3_2": 23,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nand4_2": 5,
+            "sky130_fd_sc_hd__nor2_2": 39,
+            "sky130_fd_sc_hd__nor3_2": 2,
+            "sky130_fd_sc_hd__nor3b_2": 1,
+            "sky130_fd_sc_hd__nor4_2": 1,
+            "sky130_fd_sc_hd__o211a_2": 129,
+            "sky130_fd_sc_hd__o211ai_2": 4,
+            "sky130_fd_sc_hd__o21a_2": 27,
+            "sky130_fd_sc_hd__o21ai_2": 16,
+            "sky130_fd_sc_hd__o21ba_2": 8,
+            "sky130_fd_sc_hd__o21bai_2": 2,
+            "sky130_fd_sc_hd__o221a_2": 2,
+            "sky130_fd_sc_hd__o22a_2": 4,
+            "sky130_fd_sc_hd__o22ai_2": 2,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__o32a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 150,
+            "sky130_fd_sc_hd__or3_2": 8,
+            "sky130_fd_sc_hd__or3b_2": 5,
+            "sky130_fd_sc_hd__or4_2": 3,
+            "sky130_fd_sc_hd__or4b_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 27,
+            "sky130_fd_sc_hd__xor2_2": 11
+         }
+      }
+}
+
+154. Printing statistics.
+
+=== cnn_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1132        - wires
+     1148        - wire bits
+      270        - public wires
+      286        - public wire bits
+       10        - ports
+       26        - port bits
+     1133 1.31E+04 cells
+        5   50.048   sky130_fd_sc_hd__a211o_2
+        5    62.56   sky130_fd_sc_hd__a211oi_2
+       11  110.106   sky130_fd_sc_hd__a21bo_2
+        3   33.782   sky130_fd_sc_hd__a21boi_2
+       47  411.645   sky130_fd_sc_hd__a21o_2
+       22  192.685   sky130_fd_sc_hd__a21oi_2
+       15  168.912   sky130_fd_sc_hd__a221o_2
+        1   15.014   sky130_fd_sc_hd__a221oi_2
+       46  460.442   sky130_fd_sc_hd__a22o_2
+        3   37.536   sky130_fd_sc_hd__a22oi_2
+        1   11.261   sky130_fd_sc_hd__a2bb2o_2
+        6    52.55   sky130_fd_sc_hd__a31o_2
+        1   12.512   sky130_fd_sc_hd__a31oi_2
+       22  247.738   sky130_fd_sc_hd__a32o_2
+       25   187.68   sky130_fd_sc_hd__and2_2
+        5   43.792   sky130_fd_sc_hd__and2b_2
+       24  180.173   sky130_fd_sc_hd__and3_2
+        3   30.029   sky130_fd_sc_hd__and3b_2
+        8   80.077   sky130_fd_sc_hd__and4_2
+        1   11.261   sky130_fd_sc_hd__and4b_2
+        1   12.512   sky130_fd_sc_hd__and4bb_2
+      235    5E+03   sky130_fd_sc_hd__dfxtp_2
+       39   146.39   sky130_fd_sc_hd__inv_2
+       29  326.563   sky130_fd_sc_hd__mux2_1
+       19   427.91   sky130_fd_sc_hd__mux4_2
+       77  481.712   sky130_fd_sc_hd__nand2_2
+        6    52.55   sky130_fd_sc_hd__nand2b_2
+       23  230.221   sky130_fd_sc_hd__nand3_2
+        1   11.261   sky130_fd_sc_hd__nand3b_2
+        5    62.56   sky130_fd_sc_hd__nand4_2
+       39  243.984   sky130_fd_sc_hd__nor2_2
+        2   20.019   sky130_fd_sc_hd__nor3_2
+        1   12.512   sky130_fd_sc_hd__nor3b_2
+        1   12.512   sky130_fd_sc_hd__nor4_2
+      129 1.29E+03   sky130_fd_sc_hd__o211a_2
+        4   50.048   sky130_fd_sc_hd__o211ai_2
+       27  236.477   sky130_fd_sc_hd__o21a_2
+       16  140.134   sky130_fd_sc_hd__o21ai_2
+        8   80.077   sky130_fd_sc_hd__o21ba_2
+        2   22.522   sky130_fd_sc_hd__o21bai_2
+        2   22.522   sky130_fd_sc_hd__o221a_2
+        4   40.038   sky130_fd_sc_hd__o22a_2
+        2   25.024   sky130_fd_sc_hd__o22ai_2
+        1   11.261   sky130_fd_sc_hd__o2bb2a_2
+        1   11.261   sky130_fd_sc_hd__o32a_2
+      150    938.4   sky130_fd_sc_hd__or2_2
+        8   60.058   sky130_fd_sc_hd__or3_2
+        5   43.792   sky130_fd_sc_hd__or3b_2
+        3   26.275   sky130_fd_sc_hd__or4_2
+        1    10.01   sky130_fd_sc_hd__or4b_2
+       27  439.171   sky130_fd_sc_hd__xnor2_2
+       11  178.922   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\cnn_core': 13066.281600
+     of which used for sequential elements: 4998.544000 (38.26%)
+
+155. Executing Verilog backend.
+Dumping module `\cnn_core'.
+
+156. Executing JSON backend.

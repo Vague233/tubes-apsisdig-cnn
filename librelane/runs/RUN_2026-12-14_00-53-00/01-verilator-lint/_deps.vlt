@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/edd6c9346e104fa39f3fdf79d2d13777.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/edd6c9346e104fa39f3fdf79d2d13777.bb.v"

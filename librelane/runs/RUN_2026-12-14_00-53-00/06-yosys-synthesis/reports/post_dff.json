@@ -1,0 +1,63 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/tmp/e7b45dad5fc04bf7b8e5facc48e400e5.lib ",
+   "modules": {
+      "\\cnn_core": {
+         "num_wires":         1339,
+         "num_wire_bits":     1713,
+         "num_pub_wires":     37,
+         "num_pub_wire_bits": 410,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1577,
+         "num_submodules":       0,
+         "area":              4998.544000,
+         "sequential_area":    4998.544000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 280,
+            "$_AND_": 48,
+            "$_MUX_": 545,
+            "$_NAND_": 42,
+            "$_NOR_": 43,
+            "$_NOT_": 45,
+            "$_ORNOT_": 41,
+            "$_OR_": 116,
+            "$_XNOR_": 42,
+            "$_XOR_": 140,
+            "sky130_fd_sc_hd__dfxtp_2": 235
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1339,
+         "num_wire_bits":     1713,
+         "num_pub_wires":     37,
+         "num_pub_wire_bits": 410,
+         "num_ports":         10,
+         "num_port_bits":     26,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1577,
+         "num_submodules":       0,
+         "area":              4998.544000,
+         "sequential_area":    4998.544000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 280,
+            "$_AND_": 48,
+            "$_MUX_": 545,
+            "$_NAND_": 42,
+            "$_NOR_": 43,
+            "$_NOT_": 45,
+            "$_ORNOT_": 41,
+            "$_OR_": 116,
+            "$_XNOR_": 42,
+            "$_XOR_": 140,
+            "sky130_fd_sc_hd__dfxtp_2": 235
+         }
+      }
+}
+

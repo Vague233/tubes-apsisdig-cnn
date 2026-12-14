@@ -1,0 +1,27 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Unannotated report:
+['report_parasitic_annotation -report_unannotated\n',
+ '============================================================================\n',
+ 'Found 8 unannotated drivers.\n',
+ ' clkload0/Y\n',
+ ' clkload1/X\n',
+ ' clkload2/X\n',
+ ' clkload3/X\n',
+ ' clkload4/X\n',
+ ' clkload5/X\n',
+ ' clkload6/X\n',
+ ' clkload7/Y\n',
+ 'Found 0 partially unannotated drivers.\n',
+ '\n']
+Reported nets:
+['clkload0/Y',
+ 'clkload1/X',
+ 'clkload2/X',
+ 'clkload3/X',
+ 'clkload4/X',
+ 'clkload5/X',
+ 'clkload6/X',
+ 'clkload7/Y']
+Filtered nets:
+[]
+done

@@ -1,0 +1,4 @@
+- cell: cnn_core
+  inout: []
+  input: []
+  output: []

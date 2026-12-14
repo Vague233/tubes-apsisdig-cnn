@@ -1,0 +1,14 @@
+{
+    "json_h": "/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/05-yosys-jsonheader/cnn_core.h.json",
+    "nl": "/home/danar/tubes/librelane/runs/RUN_2026-12-14_00-53-00/06-yosys-synthesis/cnn_core.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 0,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 1133,
+        "design__instance__area": 13066.2816,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

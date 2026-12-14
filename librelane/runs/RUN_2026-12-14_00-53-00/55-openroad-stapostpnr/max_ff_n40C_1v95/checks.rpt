@@ -1,0 +1,97 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+Startpoint: rd_addr[1] (input port clocked by clk)
+Endpoint: out_data[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  2.400000    2.400000 ^ input external delay
+     1    0.003791    0.017481    0.010383    2.410383 ^ rd_addr[1] (in)
+                                                         rd_addr[1] (net)
+                      0.017483    0.000000    2.410383 ^ input13/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     8    0.050785    0.380965    0.416308    2.826691 ^ input13/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net13 (net)
+                      0.381010    0.003626    2.830317 ^ _1141_/S1 (sky130_fd_sc_hd__mux4_2)
+     1    0.013638    0.073484    0.202545    3.032862 ^ _1141_/X (sky130_fd_sc_hd__mux4_2)
+                                                         net18 (net)
+                      0.073502    0.001147    3.034009 ^ output18/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     1    0.046569    0.349347    0.409557    3.443566 ^ output18/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         out_data[0] (net)
+                      0.349470    0.002853    3.446419 ^ out_data[0] (out)
+                                              3.446419   data arrival time
+
+                                 12.000000   12.000000   clock clk (rise edge)
+                                  0.000000   12.000000   clock network delay (propagated)
+                                 -0.250000   11.750000   clock uncertainty
+                                  0.000000   11.750000   clock reconvergence pessimism
+                                 -2.400000    9.349999   output external delay
+                                              9.349999   data required time
+---------------------------------------------------------------------------------------------
+                                              9.349999   data required time
+                                             -3.446419   data arrival time
+---------------------------------------------------------------------------------------------
+                                              5.903581   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_leaf_0_clk/X                      10     11        (VIOLATED)
+clkbuf_leaf_11_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_12_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_14_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_18_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_19_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_21_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_22_clk/X                     10     11        (VIOLATED)
+clkbuf_leaf_7_clk/X                      10     11        (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 8 unannotated drivers.
+ clkload0/Y
+ clkload1/X
+ clkload2/X
+ clkload3/X
+ clkload4/X
+ clkload5/X
+ clkload6/X
+ clkload7/Y
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 9
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

@@ -1,0 +1,7 @@
+
+17. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\cnn_core.\state_next' from process `\cnn_core.$proc$/home/danar/tubes/src/cnn_core.sv:46$17'.
+No latch inferred for signal `\conv3x3_core.\state_next' from process `\conv3x3_core.$proc$/home/danar/tubes/src/conv3x3_core.sv:53$70'.
+No latch inferred for signal `\kernel_rom.\weights' from process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+No latch inferred for signal `\kernel_rom.\bias' from process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.
+No latch inferred for signal `\kernel_rom.\shamt' from process `\kernel_rom.$proc$/home/danar/tubes/src/kernel_rom.sv:8$84'.

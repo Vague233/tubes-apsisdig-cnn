@@ -1,13 +1,13 @@
-Run: RUN_2026-12-12_01-05-13
-CLOCK_PERIOD: 10 ns
+Run: RUN_2026-12-14_00-53-00
+CLOCK_PERIOD: 12 ns
 
 -- Ukuran dan luas --
-Die               : 173.8 x 184.6 um  (32082 um2)
-Luas inti (core)  : 26059 um2
-Luas sel standar  : 18917 um2  (tanpa filler)
-Utilisasi         : 72.6 %
-Jumlah sel logika : 2010  (sekuensial 204, buffer perbaikan 425, di antaranya hold 37)
-Daya total (est.) : 2.863 mW
+Die               : 172.7 x 183.4 um  (31675 um2)
+Luas inti (core)  : 25911 um2
+Luas sel standar  : 18037 um2  (tanpa filler)
+Utilisasi         : 69.6 %
+Jumlah sel logika : 1931  (sekuensial 235, buffer perbaikan 395, di antaranya hold 286)
+Daya total (est.) : 2.393 mW
 
 -- Pemeriksaan layout (harus semua OK) --
 DRC routing  OK  0
@@ -17,18 +17,18 @@ LVS          OK  0
 Antena       OK  0
 
 -- Timing per corner (slack dalam ns; >= 0 berarti lulus) --
-max_ff_n40C_1v95     setup    4.717   hold   0.115   lulus
-max_ss_100C_1v60     setup   -3.553   hold   0.865   GAGAL
-max_tt_025C_1v80     setup    2.731   hold   0.314   lulus
-min_ff_n40C_1v95     setup    4.756   hold   0.111   lulus
-min_ss_100C_1v60     setup   -3.333   hold   0.861   GAGAL
-min_tt_025C_1v80     setup    2.862   hold    0.31   lulus
-nom_ff_n40C_1v95     setup    4.738   hold   0.113   lulus
-nom_ss_100C_1v60     setup   -3.437   hold   0.863   GAGAL
-nom_tt_025C_1v80     setup    2.798   hold   0.312   lulus
+max_ff_n40C_1v95     setup    5.904   hold   0.106   lulus
+max_ss_100C_1v60     setup    0.320   hold   0.881   lulus
+max_tt_025C_1v80     setup    4.661   hold   0.323   lulus
+min_ff_n40C_1v95     setup    5.947   hold   0.104   lulus
+min_ss_100C_1v60     setup    0.744   hold   0.872   lulus
+min_tt_025C_1v80     setup    4.890   hold   0.317   lulus
+nom_ff_n40C_1v95     setup    5.919   hold   0.105   lulus
+nom_ss_100C_1v60     setup    0.531   hold   0.877   lulus
+nom_tt_025C_1v80     setup    4.774   hold    0.32   lulus
 
 Layout (DRC+LVS)      : LULUS
 Timing corner tipikal : LULUS
-Timing semua corner   : GAGAL (corner lambat ss belum memenuhi)
-Catatan: 89 pelanggaran max-slew (di corner lambat)
+Timing semua corner   : LULUS
+Catatan: 273 pelanggaran max-slew (di corner lambat)
 Catatan: 2 net mengambang (floating), cek netlist
