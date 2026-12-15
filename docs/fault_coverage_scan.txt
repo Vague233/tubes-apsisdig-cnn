@@ -1,0 +1,18 @@
+ESTIMASI COVERAGE FULL-SCAN (pola acak, bukan ATPG)
+netlist          : librelane/runs/RUN_2026-12-14_00-53-00/final/nl/cnn_core.nl.v
+flip-flop        : 235 (diperlakukan sebagai masukan/keluaran semu)
+jumlah kesalahan : 7898
+terdeteksi       : 7878
+fault coverage   : 99.75 %  (7878/7898)
+kurva (jumlah pola -> terdeteksi):
+      10    5341   67.62 %
+      30    6935   87.81 %
+     100    7503   95.00 %
+     300    7638   96.71 %
+    1000    7760   98.25 %
+    3000    7799   98.75 %
+   10000    7853   99.43 %
+   30000    7878   99.75 %
+catatan: batas bawah; ATPG deterministik dapat menambah. Kesalahan yang tersisa
+         belum tentu redundan. Rantai scan tidak disisipkan, overhead area/timing tidak diukur.
+waktu: 53 s

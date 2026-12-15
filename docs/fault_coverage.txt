@@ -1,0 +1,32 @@
+RINGKASAN COVERAGE KESALAHAN STUCK-AT
+netlist                 : librelane/runs/RUN_2026-12-14_00-53-00/final/nl/cnn_core.nl.v
+sel logika              : 1528 (flip-flop 235); pohon clock dilewati: 29
+model kesalahan         : stem + branch, tanpa collapsing, pohon clock dikecualikan
+jumlah kesalahan        : 7898  (situs 3949 x 2)
+terdeteksi              : 7499
+fault coverage          : 94.95 %  (7499/7898)
+tanpa jalur ke keluaran : 0  (struktural, tidak mungkin terdeteksi)
+test coverage           : 94.95 %  (7499/7898)
+kandidat vektor         : 220; dipilih serakah: 17
+total siklus kandidat   : 65301
+kurva kumulatif (vektor terpilih -> terdeteksi):
+    1  dua_frame#7                    7061   89.40 %
+    2  dua_frame#0                    7321   92.69 %
+    3  dua_frame#1                    7392   93.59 %
+    4  acak13/k1                      7431   94.09 %
+    5  acak10/k3                      7449   94.32 %
+    6  celah#1/k0                     7462   94.48 %
+    7  bit1/k2                        7473   94.62 %
+    8  acak22/k3                      7481   94.72 %
+    9  acak20/k0                      7487   94.80 %
+   10  bit0/k2                        7490   94.83 %
+   11  acak4/k0                       7492   94.86 %
+   12  acak_ekstrem7/k0               7494   94.88 %
+   13  catur/k2                       7495   94.90 %
+   14  gradasi_balik/k2               7496   94.91 %
+   15  gradasi_balik/k3               7497   94.92 %
+   16  acak3/k0                       7498   94.94 %
+   17  celah#4/k0                     7499   94.95 %
+catatan: simulasi 2-nilai, keadaan awal flip-flop acak yang sama di semua mesin;
+         'tidak terdeteksi vektor kandidat' BUKAN bukti redundan, hanya belum terdeteksi.
+waktu: 126 s

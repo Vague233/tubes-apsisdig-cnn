@@ -1,0 +1,400 @@
+jenis,situs,sa,kategori
+stem,"_0419_",1,tidak terdeteksi vektor kandidat
+stem,"_0435_",0,tidak terdeteksi vektor kandidat
+stem,"_0648_",1,tidak terdeteksi vektor kandidat
+stem,"_0658_",0,tidak terdeteksi vektor kandidat
+stem,"_0658_",1,tidak terdeteksi vektor kandidat
+stem,"_0664_",1,tidak terdeteksi vektor kandidat
+stem,"_0665_",0,tidak terdeteksi vektor kandidat
+stem,"_0666_",0,tidak terdeteksi vektor kandidat
+stem,"_0667_",0,tidak terdeteksi vektor kandidat
+stem,"_0668_",1,tidak terdeteksi vektor kandidat
+stem,"_0669_",0,tidak terdeteksi vektor kandidat
+stem,"_0670_",1,tidak terdeteksi vektor kandidat
+stem,"_0671_",1,tidak terdeteksi vektor kandidat
+stem,"_0672_",1,tidak terdeteksi vektor kandidat
+stem,"_0673_",0,tidak terdeteksi vektor kandidat
+stem,"_0748_",0,tidak terdeteksi vektor kandidat
+stem,"_0779_",0,tidak terdeteksi vektor kandidat
+stem,"_0790_",0,tidak terdeteksi vektor kandidat
+stem,"_0220_",1,tidak terdeteksi vektor kandidat
+stem,"_0225_",1,tidak terdeteksi vektor kandidat
+stem,"_0228_",0,tidak terdeteksi vektor kandidat
+stem,"_0229_",0,tidak terdeteksi vektor kandidat
+stem,"_0393_",0,tidak terdeteksi vektor kandidat
+stem,"net101",1,tidak terdeteksi vektor kandidat
+stem,"net102",1,tidak terdeteksi vektor kandidat
+stem,"net103",1,tidak terdeteksi vektor kandidat
+stem,"net104",1,tidak terdeteksi vektor kandidat
+stem,"net105",1,tidak terdeteksi vektor kandidat
+stem,"net106",1,tidak terdeteksi vektor kandidat
+stem,"net107",1,tidak terdeteksi vektor kandidat
+stem,"net108",1,tidak terdeteksi vektor kandidat
+stem,"net109",1,tidak terdeteksi vektor kandidat
+stem,"net29",0,tidak terdeteksi vektor kandidat
+stem,"net30",0,tidak terdeteksi vektor kandidat
+stem,"net91",0,tidak terdeteksi vektor kandidat
+stem,"net92",1,tidak terdeteksi vektor kandidat
+stem,"net93",1,tidak terdeteksi vektor kandidat
+stem,"net94",1,tidak terdeteksi vektor kandidat
+stem,"net95",1,tidak terdeteksi vektor kandidat
+stem,"net96",1,tidak terdeteksi vektor kandidat
+stem,"net97",1,tidak terdeteksi vektor kandidat
+stem,"net223",0,tidak terdeteksi vektor kandidat
+stem,"net227",0,tidak terdeteksi vektor kandidat
+stem,"net232",0,tidak terdeteksi vektor kandidat
+stem,"net239",0,tidak terdeteksi vektor kandidat
+stem,"net284",0,tidak terdeteksi vektor kandidat
+stem,"net287",0,tidak terdeteksi vektor kandidat
+stem,"net296",0,tidak terdeteksi vektor kandidat
+stem,"net306",0,tidak terdeteksi vektor kandidat
+stem,"net307",0,tidak terdeteksi vektor kandidat
+stem,"net308",0,tidak terdeteksi vektor kandidat
+stem,"net313",0,tidak terdeteksi vektor kandidat
+stem,"net320",0,tidak terdeteksi vektor kandidat
+stem,"net325",0,tidak terdeteksi vektor kandidat
+stem,"net334",0,tidak terdeteksi vektor kandidat
+stem,"net340",0,tidak terdeteksi vektor kandidat
+stem,"net378",0,tidak terdeteksi vektor kandidat
+stem,"net379",0,tidak terdeteksi vektor kandidat
+stem,"net380",0,tidak terdeteksi vektor kandidat
+stem,"net382",1,tidak terdeteksi vektor kandidat
+branch,"\col[1] -> _0863_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.state[0] -> _1268_.B",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.bit_pos[6] -> _1152_.A1",0,tidak terdeteksi vektor kandidat
+branch,"\eng_result[0] -> _0879_.A",1,tidak terdeteksi vektor kandidat
+branch,"net98 -> _1271_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net98 -> _1568_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net98 -> _1584_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net98 -> _1600_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net98 -> _1616_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net98 -> _1682_.A",1,tidak terdeteksi vektor kandidat
+branch,"\u_engine.state[1] -> _1266_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.state[1] -> _1268_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.state[1] -> _1272_.A",0,tidak terdeteksi vektor kandidat
+branch,"net99 -> _0890_.C",1,tidak terdeteksi vektor kandidat
+branch,"net99 -> _1552_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net99 -> _1632_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net99 -> _1648_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net99 -> _1684_.A",1,tidak terdeteksi vektor kandidat
+branch,"net90 -> _0896_.A",0,tidak terdeteksi vektor kandidat
+branch,"net90 -> _1235_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net90 -> _1239_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net90 -> _1274_.A",0,tidak terdeteksi vektor kandidat
+branch,"net90 -> _1284_.A",0,tidak terdeteksi vektor kandidat
+branch,"net90 -> _1284_.A",1,tidak terdeteksi vektor kandidat
+branch,"net90 -> _1690_.A",0,tidak terdeteksi vektor kandidat
+branch,"net82 -> _0916_.B",1,tidak terdeteksi vektor kandidat
+branch,"net82 -> _0978_.A",1,tidak terdeteksi vektor kandidat
+branch,"net82 -> _1010_.A",1,tidak terdeteksi vektor kandidat
+branch,"_0456_ -> _0906_.A_N",0,tidak terdeteksi vektor kandidat
+branch,"_0460_ -> _0912_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0547_ -> _1001_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0549_ -> _1002_.C",1,tidak terdeteksi vektor kandidat
+branch,"net79 -> _1122_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0554_ -> _1124_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0613_ -> _1123_.A",1,tidak terdeteksi vektor kandidat
+branch,"\u_engine.px_ext[3] -> _1124_.A1",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.px_ext[3] -> _1124_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0602_ -> _1090_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0639_ -> _1117_.A2",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.px_ext[4] -> _1122_.A_N",0,tidak terdeteksi vektor kandidat
+branch,"_0643_ -> _1124_.B1",1,tidak terdeteksi vektor kandidat
+branch,"_0646_ -> _1103_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0645_ -> _1103_.A",0,tidak terdeteksi vektor kandidat
+branch,"_0645_ -> _1103_.A",1,tidak terdeteksi vektor kandidat
+branch,"_0649_ -> _1121_.A1",0,tidak terdeteksi vektor kandidat
+branch,"_0649_ -> _1121_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0651_ -> _1126_.A",0,tidak terdeteksi vektor kandidat
+branch,"_0652_ -> _1121_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0654_ -> _1120_.B1",0,tidak terdeteksi vektor kandidat
+branch,"_0641_ -> _1120_.A1",0,tidak terdeteksi vektor kandidat
+branch,"_0656_ -> _1120_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0656_ -> _1120_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0640_ -> _1113_.A_N",0,tidak terdeteksi vektor kandidat
+branch,"_0640_ -> _1113_.A_N",1,tidak terdeteksi vektor kandidat
+branch,"_0657_ -> _1113_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0657_ -> _1113_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0673_ -> _1130_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0673_ -> _1753_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0673_ -> _1754_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0673_ -> _1755_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0673_ -> _1756_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0673_ -> _1757_.A2",0,tidak terdeteksi vektor kandidat
+branch,"\state[2] -> _1140_.A",0,tidak terdeteksi vektor kandidat
+branch,"\state[2] -> hold382.A",1,tidak terdeteksi vektor kandidat
+branch,"_0677_ -> _1711_.A",0,tidak terdeteksi vektor kandidat
+branch,"_0677_ -> _1732_.C",0,tidak terdeteksi vektor kandidat
+branch,"\pool[0][0] -> _1696_.A0",0,tidak terdeteksi vektor kandidat
+branch,"\pool[1][0] -> _1696_.A1",0,tidak terdeteksi vektor kandidat
+branch,"\pool[2][0] -> _1696_.A2",0,tidak terdeteksi vektor kandidat
+branch,"\pool[3][0] -> _1696_.A3",0,tidak terdeteksi vektor kandidat
+branch,"\pool[3][1] -> _1695_.A3",0,tidak terdeteksi vektor kandidat
+branch,"net70 -> _1273_.A1",0,tidak terdeteksi vektor kandidat
+branch,"net70 -> _1273_.A1",1,tidak terdeteksi vektor kandidat
+branch,"net87 -> _1271_.A1",0,tidak terdeteksi vektor kandidat
+branch,"net87 -> _1271_.A1",1,tidak terdeteksi vektor kandidat
+branch,"net34 -> _1152_.A2",0,tidak terdeteksi vektor kandidat
+branch,"net73 -> _1153_.A1",1,tidak terdeteksi vektor kandidat
+branch,"net73 -> _1419_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0687_ -> _1170_.C",1,tidak terdeteksi vektor kandidat
+branch,"net72 -> _1170_.B",1,tidak terdeteksi vektor kandidat
+branch,"net72 -> _1265_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0696_ -> _1419_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0426_ -> _1266_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0426_ -> _1270_.A",0,tidak terdeteksi vektor kandidat
+branch,"_0743_ -> _1227_.B",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[19] -> _1232_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[19] -> hold379.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[11] -> _1229_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[11] -> hold380.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[10] -> hold334.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[9] -> hold313.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[8] -> hold378.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[15] -> _1230_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[15] -> _1388_.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[15] -> hold340.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[14] -> _1230_.B",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[14] -> hold223.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[13] -> _1230_.C",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[13] -> hold227.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[12] -> _1230_.D",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[12] -> hold239.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[18] -> _1231_.B1",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[17] -> _1231_.C1",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[17] -> hold306.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[16] -> _1232_.B",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[16] -> hold320.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[4] -> hold287.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[5] -> hold284.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[1] -> hold325.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[6] -> hold307.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[2] -> hold232.A",0,tidak terdeteksi vektor kandidat
+branch,"net91 -> _1243_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net91 -> _1247_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net91 -> _1251_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net91 -> _1255_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net91 -> _1259_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net91 -> _1263_.B1",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[7] -> hold308.A",0,tidak terdeteksi vektor kandidat
+branch,"\u_engine.acc[3] -> hold296.A",0,tidak terdeteksi vektor kandidat
+branch,"_0776_ -> _1269_.A",0,tidak terdeteksi vektor kandidat
+branch,"eng_start -> _1268_.C_N",1,tidak terdeteksi vektor kandidat
+branch,"_0778_ -> _1269_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0777_ -> _1271_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0779_ -> _1271_.B1",0,tidak terdeteksi vektor kandidat
+branch,"_0779_ -> _1273_.S",0,tidak terdeteksi vektor kandidat
+branch,"_0779_ -> _1275_.A_N",0,tidak terdeteksi vektor kandidat
+branch,"_0779_ -> _1278_.A2",0,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1277_.A",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1278_.A1",0,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1278_.A1",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1293_.A",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1420_.A",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1650_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1686_.A",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1688_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1758_.A",1,tidak terdeteksi vektor kandidat
+branch,"net100 -> _1759_.C1",1,tidak terdeteksi vektor kandidat
+branch,"_0774_ -> _1282_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0774_ -> _1293_.C",1,tidak terdeteksi vektor kandidat
+branch,"_0785_ -> _1280_.A3",1,tidak terdeteksi vektor kandidat
+branch,"_0788_ -> _1284_.B",1,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1286_.A1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1294_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1301_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1308_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1315_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1322_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1329_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1335_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1401_.A2",0,tidak terdeteksi vektor kandidat
+branch,"net29 -> _1407_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0835_ -> _1366_.C",1,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1342_.A2",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1348_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1355_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1361_.A2",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1372_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1378_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1385_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1414_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> _1418_.B1",0,tidak terdeteksi vektor kandidat
+branch,"net30 -> fanout29.A",0,tidak terdeteksi vektor kandidat
+branch,"_0851_ -> _1367_.B1_N",0,tidak terdeteksi vektor kandidat
+branch,"_0852_ -> _1367_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0856_ -> _1376_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0856_ -> _1382_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0858_ -> _1393_.A",0,tidak terdeteksi vektor kandidat
+branch,"_0211_ -> _1377_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0212_ -> _1382_.B1",1,tidak terdeteksi vektor kandidat
+branch,"_0212_ -> _1384_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0214_ -> _1382_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0214_ -> _1382_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0214_ -> _1393_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0215_ -> _1383_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0217_ -> _1389_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0217_ -> _1394_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0219_ -> _1392_.A",0,tidak terdeteksi vektor kandidat
+branch,"_0222_ -> _1390_.C1",1,tidak terdeteksi vektor kandidat
+branch,"\u_engine.prod_ext[15] -> _1388_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0223_ -> _1389_.B1",0,tidak terdeteksi vektor kandidat
+branch,"_0223_ -> _1392_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0223_ -> _1394_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0223_ -> _1394_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0224_ -> _1390_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0224_ -> _1392_.C",0,tidak terdeteksi vektor kandidat
+branch,"_0790_ -> _1391_.B1",0,tidak terdeteksi vektor kandidat
+branch,"_0790_ -> fanout30.A",0,tidak terdeteksi vektor kandidat
+branch,"_0228_ -> _1393_.C",0,tidak terdeteksi vektor kandidat
+branch,"_0228_ -> _1394_.B1",0,tidak terdeteksi vektor kandidat
+branch,"_0228_ -> _1394_.B1",1,tidak terdeteksi vektor kandidat
+branch,"_0232_ -> _1412_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0232_ -> _1413_.A",1,tidak terdeteksi vektor kandidat
+branch,"_0234_ -> _1405_.A2",0,tidak terdeteksi vektor kandidat
+branch,"_0234_ -> _1408_.B",0,tidak terdeteksi vektor kandidat
+branch,"_0237_ -> _1412_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0237_ -> _1413_.B",1,tidak terdeteksi vektor kandidat
+branch,"_0239_ -> _1408_.C_N",1,tidak terdeteksi vektor kandidat
+branch,"net231 -> _1414_.B2",0,tidak terdeteksi vektor kandidat
+branch,"_0243_ -> _1417_.A1",1,tidak terdeteksi vektor kandidat
+branch,"_0242_ -> _1413_.C",1,tidak terdeteksi vektor kandidat
+branch,"_0245_ -> _1412_.B1",0,tidak terdeteksi vektor kandidat
+branch,"_0246_ -> _1416_.B",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1424_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1440_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1456_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1464_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1472_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1480_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1488_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1504_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> _1544_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net93 -> fanout92.A",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1426_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1434_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1450_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1466_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1474_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1482_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1490_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1498_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1514_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net101 -> _1574_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1428_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1444_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1508_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1524_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1540_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1556_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1572_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1588_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1604_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net94 -> _1620_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1430_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1436_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1446_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1462_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1478_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1484_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1494_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1500_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1542_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net104 -> _1558_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1432_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1448_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1496_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1512_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1528_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1560_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1576_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1592_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1608_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net92 -> _1624_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1438_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1454_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1470_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1486_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1534_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1550_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1610_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1626_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1642_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net107 -> _1658_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1442_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1458_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1502_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1518_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1530_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1590_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1606_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1622_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> _1638_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net102 -> fanout101.A",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1452_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1468_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1532_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1548_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1564_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1580_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1596_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1612_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1628_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net105 -> _1660_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1460_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1476_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1492_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1506_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1522_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1538_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1554_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1570_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> _1586_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net95 -> fanout94.A",1,tidak terdeteksi vektor kandidat
+branch,"net106 -> _1510_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net106 -> _1516_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net106 -> _1526_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net106 -> _1644_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net106 -> fanout104.A",1,tidak terdeteksi vektor kandidat
+branch,"net106 -> fanout105.A",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> _1520_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> _1536_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> _1640_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> _1656_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> fanout93.A",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> fanout95.A",1,tidak terdeteksi vektor kandidat
+branch,"net97 -> fanout96.A",1,tidak terdeteksi vektor kandidat
+branch,"net103 -> _1546_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net103 -> _1562_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net103 -> _1578_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net103 -> _1594_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net103 -> _1654_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1566_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1582_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1598_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1614_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1630_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1646_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net108 -> _1662_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net96 -> _1602_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net96 -> _1618_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net96 -> _1634_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net96 -> _1636_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net96 -> _1652_.C1",1,tidak terdeteksi vektor kandidat
+branch,"net45 -> _1759_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0419_ -> _1665_.A2",1,tidak terdeteksi vektor kandidat
+branch,"_0419_ -> _1666_.B",1,tidak terdeteksi vektor kandidat
+branch,"net213 -> _1689_.B2",0,tidak terdeteksi vektor kandidat
+branch,"net384 -> _1759_.A1",0,tidak terdeteksi vektor kandidat
+branch,"net384 -> _1759_.A1",1,tidak terdeteksi vektor kandidat
+branch,"\pool_sel[1] -> _1742_.A",1,tidak terdeteksi vektor kandidat
+branch,"_0000_ -> _1696_.S0",1,tidak terdeteksi vektor kandidat
+branch,"_0001_ -> _1696_.S1",1,tidak terdeteksi vektor kandidat
+branch,"net14 -> fanout109.A",1,tidak terdeteksi vektor kandidat
+branch,"net14 -> fanout97.A",1,tidak terdeteksi vektor kandidat
+branch,"net109 -> fanout102.A",1,tidak terdeteksi vektor kandidat
+branch,"net109 -> fanout103.A",1,tidak terdeteksi vektor kandidat
+branch,"net109 -> fanout106.A",1,tidak terdeteksi vektor kandidat
+branch,"net109 -> fanout107.A",1,tidak terdeteksi vektor kandidat
+branch,"net109 -> fanout108.A",1,tidak terdeteksi vektor kandidat
+branch,"_0436_ -> fanout91.A",0,tidak terdeteksi vektor kandidat

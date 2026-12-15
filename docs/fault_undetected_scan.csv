@@ -1,0 +1,21 @@
+jenis,situs,sa,kategori
+stem,"_0658_",0,tidak terdeteksi pola acak
+branch,"\u_engine.state[1] -> _1272_.A",0,tidak terdeteksi pola acak
+branch,"_0460_ -> _0912_.B",1,tidak terdeteksi pola acak
+branch,"_0549_ -> _1002_.C",1,tidak terdeteksi pola acak
+branch,"net79 -> _1122_.B",1,tidak terdeteksi pola acak
+branch,"_0649_ -> _1121_.A1",0,tidak terdeteksi pola acak
+branch,"_0649_ -> _1121_.A1",1,tidak terdeteksi pola acak
+branch,"_0651_ -> _1126_.A",0,tidak terdeteksi pola acak
+branch,"_0652_ -> _1121_.A2",1,tidak terdeteksi pola acak
+branch,"_0640_ -> _1113_.A_N",1,tidak terdeteksi pola acak
+branch,"_0657_ -> _1113_.B",0,tidak terdeteksi pola acak
+branch,"_0426_ -> _1270_.A",0,tidak terdeteksi pola acak
+branch,"\u_engine.acc[19] -> _1232_.A",0,tidak terdeteksi pola acak
+branch,"\u_engine.acc[11] -> _1229_.A",0,tidak terdeteksi pola acak
+branch,"\u_engine.acc[9] -> _1229_.C",0,tidak terdeteksi pola acak
+branch,"_0746_ -> _1249_.S",0,tidak terdeteksi pola acak
+branch,"\u_engine.acc[4] -> _1249_.A1",0,tidak terdeteksi pola acak
+branch,"\u_engine.acc[6] -> _1257_.A1",1,tidak terdeteksi pola acak
+branch,"_0835_ -> _1366_.C",1,tidak terdeteksi pola acak
+branch,"_0224_ -> _1392_.C",0,tidak terdeteksi pola acak
