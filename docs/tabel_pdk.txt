@@ -1,0 +1,38 @@
+Run 1 (Sky130): RUN_2026-12-14_00-53-00
+Run 2 (GF180MCU): RUN_2026-12-15_16-35-34
+
+Metrik                                          Sky130        GF180MCU   rasio 2/1
+----------------------------------------------------------------------------------
+PDK                                            sky130A       gf180mcuD           -
+Pustaka sel                            sky130_fd_sc_hdgf180mcu_fd_sc_mcu7t5v0           -
+Tegangan inti (corner tt)                       1.80 V          5.00 V           -
+Periode clock (ns)                                12.0            50.0           -
+Jumlah sel logika                                 1931            2044       1.06x
+Flip-flop                                          235             235       1.00x
+Buffer perbaikan timing                            395             108       0.27x
+Luas sel standar (um2)                         18037.3           41722       2.31x
+Luas die (um2)                                 31674.9         79988.9       2.53x
+Utilisasi sel standar (%)                         69.6            61.9           -
+Setup slack tt (ns)                              4.661            24.4           -
+Setup slack terburuk, corner ss (ns)             0.320            11.4           -
+Slack reg-ke-reg tt (ns)                         6.199            37.4           -
+Slack reg-ke-reg ss (ns)                         0.779            26.7           -
+Fmax reg-ke-reg tt, estimasi (MHz)               172.4            79.2           -
+Fmax reg-ke-reg ss, estimasi (MHz)                89.1            42.9           -
+Hold slack terkecil (ns)                         0.104           0.213           -
+Daya tt nominal, total (mW)                      2.040           6.031       2.96x
+  di antaranya clock (mW)                        0.597           1.711           -
+  di antaranya sekuensial (mW)                   0.884           2.788           -
+  di antaranya kombinasional (mW)                0.559           1.531           -
+DRC Magic                                            0               0           -
+DRC KLayout                                          0               -           -
+LVS error                                            0               0           -
+Pelanggaran antena                                   0               0           -
+Pelanggaran max-slew                               273              10           -
+Pelanggaran max-fanout                               9              14           -
+Pelanggaran max-cap                                  0               0           -
+Corner dianalisis                                    9               9           -
+
+Corner dipakai untuk 'terburuk': Sky130 tt=max_tt_025C_1v80 ss=max_ss_100C_1v60; GF180MCU tt=max_tt_025C_5v00 ss=max_ss_125C_4v50
+Catatan: Fmax di sini = 1000/(periode - slack reg-ke-reg), estimasi kasar tanpa jalur I/O.
+Catatan: daya tidak sebanding langsung karena tegangan inti berbeda (lihat baris tegangan).

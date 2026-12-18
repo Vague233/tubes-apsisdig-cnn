@@ -1,34 +1,34 @@
-Run: RUN_2026-12-14_00-53-00
-CLOCK_PERIOD: 12 ns
+Run: RUN_2026-12-15_16-35-34
+CLOCK_PERIOD: 50 ns
 
 -- Ukuran dan luas --
-Die               : 172.7 x 183.4 um  (31675 um2)
-Luas inti (core)  : 25911 um2
-Luas sel standar  : 18037 um2  (tanpa filler)
-Utilisasi         : 69.6 %
-Jumlah sel logika : 1931  (sekuensial 235, buffer perbaikan 395, di antaranya hold 286)
-Daya total (est.) : 2.393 mW
+Die               : 274.0 x 291.9 um  (79989 um2)
+Luas inti (core)  : 67371 um2
+Luas sel standar  : 41722 um2  (tanpa filler)
+Utilisasi         : 61.9 %
+Jumlah sel logika : 2044  (sekuensial 235, buffer perbaikan 108, di antaranya hold 0)
+Daya total (est.) : 7.574 mW
 
 -- Pemeriksaan layout (harus semua OK) --
 DRC routing  OK  0
 DRC Magic    OK  0
-DRC KLayout  OK  0
+DRC KLayout  PERIKSA  
 LVS          OK  0
 Antena       OK  0
 
 -- Timing per corner (slack dalam ns; >= 0 berarti lulus) --
-max_ff_n40C_1v95     setup    5.904   hold   0.106   lulus
-max_ss_100C_1v60     setup    0.320   hold   0.881   lulus
-max_tt_025C_1v80     setup    4.661   hold   0.323   lulus
-min_ff_n40C_1v95     setup    5.947   hold   0.104   lulus
-min_ss_100C_1v60     setup    0.744   hold   0.872   lulus
-min_tt_025C_1v80     setup    4.890   hold   0.317   lulus
-nom_ff_n40C_1v95     setup    5.919   hold   0.105   lulus
-nom_ss_100C_1v60     setup    0.531   hold   0.877   lulus
-nom_tt_025C_1v80     setup    4.774   hold    0.32   lulus
+max_ff_n40C_5v50     setup   27.104   hold   0.215   lulus
+max_ss_125C_4v50     setup   11.449   hold   1.169   lulus
+max_tt_025C_5v00     setup   24.412   hold   0.508   lulus
+min_ff_n40C_5v50     setup   27.206   hold   0.213   lulus
+min_ss_125C_4v50     setup   12.692   hold   1.164   lulus
+min_tt_025C_5v00     setup   25.133   hold   0.505   lulus
+nom_ff_n40C_5v50     setup   27.164   hold   0.214   lulus
+nom_ss_125C_4v50     setup   12.128   hold   1.166   lulus
+nom_tt_025C_5v00     setup   24.805   hold   0.506   lulus
 
-Layout (DRC+LVS)      : LULUS
+Layout (DRC+LVS)      : BELUM
 Timing corner tipikal : LULUS
 Timing semua corner   : LULUS
-Catatan: 273 pelanggaran max-slew (di corner lambat)
+Catatan: 10 pelanggaran max-slew (di corner lambat)
 Catatan: 2 net mengambang (floating), cek netlist
